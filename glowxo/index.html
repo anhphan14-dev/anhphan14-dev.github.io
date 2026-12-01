@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glow XO: Neon Tic Tac Toe</title>
+<meta name="description" content="Neon tic tac toe against an AI that plays perfectly: Slide 3x3, Classic, Vanishing, Ultimate and Infinite Caro five-in-a-row. Offline.">
+<meta property="og:title" content="Glow XO: Neon Tic Tac Toe">
+<meta property="og:description" content="Glowing glass XO. Seven ways to play. Can you beat Impossible?">
+<meta property="og:image" content="https://anhphan14-dev.github.io/glowxo/img/feature-graphic.png">
+<link rel="icon" href="icon-512.png">
+<style>
+  :root { --gold: #19e3ff; --gold-light: #ffffff; --accent: #8a2be2; --night: #060818;
+    --bg: #f6f7ff; --fg: #141a3d; --muted: #4f5a7a; --card: #ffffff; --line: #e0e3f5; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0b1030; --fg: #f3f1ff; --muted: #a9b0d6; --card: #17204a; --line: #26306a; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--accent); }
+  @media (prefers-color-scheme: dark) { a { color: var(--gold); } }
+  .hero { background: radial-gradient(circle at 50% 30%, #5a2bd6, #241168 50%, var(--night)); color: #fff; text-align: center; padding: 64px 16px 72px; }
+  .hero img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
+  .hero h1 { font-size: 2.6rem; margin: 20px 0 6px; line-height: 1.1; color: var(--gold-light); font-weight: 900; }
+  .hero p { margin: 0 auto; max-width: 560px; opacity: .92; font-size: 1.1rem; }
+  .btn { display: inline-block; margin-top: 28px; padding: 13px 26px; border-radius: 999px; background: var(--gold); color: #02222a; font-weight: 800; text-decoration: none; }
+  main { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: -36px 0 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; box-shadow: 0 4px 18px rgba(0,0,0,.08); }
+  .card .emoji { font-size: 28px; }
+  .card h3 { margin: 8px 0 4px; font-size: 1.05rem; }
+  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  h2 { text-align: center; margin: 56px 0 20px; }
+  .shots { display: flex; gap: 16px; overflow-x: auto; padding: 4px 4px 16px; scroll-snap-type: x mandatory; }
+  .shots img { height: 460px; width: auto; border-radius: 18px; scroll-snap-align: center; flex: none; box-shadow: 0 6px 22px rgba(0,0,0,.2); }
+  @media (max-width: 480px) { .shots img { height: 380px; } .hero h1 { font-size: 2.2rem; } }
+  footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 48px 16px 40px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="icon-512.png" alt="Glow XO icon">
+  <h1>Glow XO: Neon Tic Tac Toe</h1>
+  <p>Glowing glass X and O, seven ways to play, and an AI that never makes a mistake on Impossible. Slide, vanish, go ultimate or play on an infinite board.</p>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.anhrice.glowxo">Get it on Google Play</a>
+</header>
+<main>
+  <section class="features">
+    <div class="card"><div class="emoji">🔀</div><h3>Slide 3×3 (default)</h3><p>Each side places 3 pieces, then slides them to a touching empty cell to line up 3 in a row.</p></div>
+    <div class="card"><div class="emoji">⭕</div><h3>Classic 3×3</h3><p>The original game: place pieces, first to 3 in a row wins. Impossible always draws at best, so can you?</p></div>
+    <div class="card"><div class="emoji">👻</div><h3>Vanishing 3×3</h3><p>Only 3 pieces live at a time. Place a 4th and your oldest fades away. No draws, pure tactics.</p></div>
+    <div class="card"><div class="emoji">🔲</div><h3>Grid 5×5 and Gomoku 15×15</h3><p>4 in a row on a 5×5 grid, or the classic Caro board: 5 in a row on 15×15.</p></div>
+    <div class="card"><div class="emoji">♾️</div><h3>Infinite Caro</h3><p>A board with no edges. Drag to explore, pinch to zoom, first to 5 in a row wins.</p></div>
+    <div class="card"><div class="emoji">🧩</div><h3>Ultimate XO</h3><p>Nine boards in one. Where you play decides where your opponent must play next. Win three boards in a row.</p></div>
+    <div class="card"><div class="emoji">🤖</div><h3>AI with four levels</h3><p>Easy, Normal, Hard and Impossible: a perfect solver on the 3×3 games and a deep search engine on the big boards. Or play a friend on the same phone.</p></div>
+    <div class="card"><div class="emoji">💎</div><h3>Glass crystal look</h3><p>Hollow iridescent pieces with sparkles, six glowing colour themes to unlock, trophies, streaks, hints and undo. Offline and free.</p></div>
+  </section>
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <img src="img/screen-01.png" alt="Main menu" loading="lazy">
+    <img src="img/screen-02.png" alt="Game modes" loading="lazy">
+    <img src="img/screen-03.png" alt="Slide 3x3" loading="lazy">
+    <img src="img/screen-04.png" alt="Gomoku 15x15" loading="lazy">
+    <img src="img/screen-05.png" alt="Infinite Caro" loading="lazy">
+    <img src="img/screen-06.png" alt="Ultimate XO" loading="lazy">
+    <img src="img/screen-07.png" alt="Victory" loading="lazy">
+    <img src="img/screen-08.png" alt="Themes" loading="lazy">
+  </div></main>
+<footer>
+  <p><a href="privacy-policy.html">Privacy Policy</a> · <a href="mailto:tanh.naht@gmail.com">Contact</a></p>
+  <p><a href="../">More games &amp; apps from anhrice</a></p>
+  <p>© 2026 anhrice</p>
+</footer>
+</body>
+</html>
