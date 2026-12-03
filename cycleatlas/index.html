@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cycle Atlas: Future Timeline</title>
+<meta name="description" content="Chart Benner, Kondratieff, feng shui Three Eras Nine Periods, numerology and your own birth cycles on one scrollable timeline, past and future.">
+<meta property="og:title" content="Cycle Atlas: Future Timeline">
+<meta property="og:description" content="Economic, astrological, numerology and feng shui cycles on one timeline.">
+<meta property="og:image" content="https://anhphan14-dev.github.io/cycleatlas/img/feature-graphic.png">
+<link rel="icon" href="icon-512.png">
+<style>
+  :root {
+    --gold: #ffc83d; --cyan: #4fd8ff; --violet: #2a1d6e; --night: #0b0a1c;
+    --bg: #f5f4fb; --fg: #1a1636; --muted: #5a5478; --card: #ffffff; --line: #e0dcef;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f0d24; --fg: #efeaff; --muted: #a8a0c8; --card: #1c1a38; --line: #2e2a58; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: #5a3fd1; }
+  @media (prefers-color-scheme: dark) { a { color: var(--gold); } }
+  .hero { background: linear-gradient(170deg, var(--violet), var(--night)); color: #fff;
+          text-align: center; padding: 64px 16px 72px; }
+  .hero img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+  .hero h1 { font-size: 2.6rem; margin: 20px 0 6px; line-height: 1.1; color: var(--gold); font-weight: 900; }
+  .hero p { margin: 0 auto; max-width: 580px; opacity: .92; font-size: 1.1rem; }
+  .rule { display: inline-flex; gap: 12px; margin-top: 20px; flex-wrap: wrap; justify-content: center; }
+  .rule span { border-radius: 12px; padding: 8px 16px; font-weight: 800; }
+  .rule .even { background: rgba(79,216,255,.15); color: var(--cyan); border: 1px solid rgba(79,216,255,.5); }
+  .rule .odd { background: rgba(255,200,61,.15); color: var(--gold); border: 1px solid rgba(255,200,61,.5); }
+  .btn { display: inline-block; margin-top: 28px; padding: 13px 26px; border-radius: 999px;
+         background: var(--gold); color: var(--night); font-weight: 800; text-decoration: none; }
+  .btn:hover { filter: brightness(1.08); }
+  main { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: -36px 0 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+          padding: 20px; box-shadow: 0 4px 18px rgba(0,0,0,.06); }
+  .card .emoji { font-size: 28px; }
+  .card h3 { margin: 8px 0 4px; font-size: 1.05rem; }
+  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  h2 { text-align: center; margin: 56px 0 20px; }
+  .shots { display: flex; gap: 16px; overflow-x: auto; padding: 4px 4px 16px; scroll-snap-type: x mandatory; }
+  .shots img { height: 460px; width: auto; border-radius: 18px; scroll-snap-align: center;
+               flex: none; box-shadow: 0 6px 22px rgba(0,0,0,.18); }
+  @media (max-width: 480px) { .shots img { height: 380px; } .hero h1 { font-size: 2.2rem; } }
+  footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 48px 16px 40px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="icon-512.png" alt="Cycle Atlas icon">
+  <h1>Cycle Atlas: Future Timeline</h1>
+  <p>Every famous cycle on one chart. Drag back to 1900, drag forward to 2100, switch lines on and off, and add your own birth date.</p>
+  <div class="rule"><span class="even">West: Benner, Kondratieff, numerology</span><span class="odd">East: Tam Nguyên Cửu Vận, flying stars</span></div><br>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.anhrice.cycleatlas">Get it on Google Play</a>
+</header>
+<main>
+  <section class="features">
+    <div class="card"><div class="emoji">📈</div><h3>One timeline, 29 cycles</h3><p>Samuel Benner's panic and buy-sell years, Kondratieff waves, real-estate and Juglar cycles, the US presidential cycle, sunspots, Jupiter–Saturn and more.</p></div>
+    <div class="card"><div class="emoji">☯️</div><h3>East and West schools</h3><p>Three Eras Nine Periods (Period 9 = 2024–2043), annual and monthly flying stars, Five Elements, zodiac clashes, Tam Tai, Kim Lâu and the Nine Stars; plus numerology.</p></div>
+    <div class="card"><div class="emoji">👆</div><h3>Drag, fling and zoom</h3><p>Pinch from 3 months to 200 years. A centre cursor reads every line for the exact month, with a plain-language note.</p></div>
+    <div class="card"><div class="emoji">🎂</div><h3>Your own cycles</h3><p>Enter a birth date for Personal Year, Life Pinnacles, biorhythm, planet returns, nạp âm element and Nine Star Ki. It stays on your phone.</p></div>
+    <div class="card"><div class="emoji">🗓️</div><h3>Year view</h3><p>A month-by-month heat map of every line you switched on, for any year.</p></div>
+    <div class="card"><div class="emoji">🌐</div><h3>English and Tiếng Việt</h3><p>Works offline. Patterns for culture and curiosity, not financial advice.</p></div>
+  </section>
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <img src="img/screen-01.png" alt="Economic cycles from 1900 to 2020" loading="lazy">
+    <img src="img/screen-02.png" alt="Personal cycles in Vietnamese" loading="lazy">
+    <img src="img/screen-03.png" alt="Biorhythm and moon zoomed in" loading="lazy">
+    <img src="img/screen-04.png" alt="Year heat map" loading="lazy">
+    <img src="img/screen-05.png" alt="Lines by school" loading="lazy">
+    <img src="img/screen-06.png" alt="Me tab" loading="lazy">
+  </div>
+</main>
+<footer>
+  <p><a href="privacy-policy.html">Privacy Policy</a> · <a href="mailto:tanh.naht@gmail.com">Contact</a></p>
+  <p><a href="../">More games &amp; apps from anhrice</a></p>
+  <p>© 2026 anhrice</p>
+</footer>
+</body>
+</html>
