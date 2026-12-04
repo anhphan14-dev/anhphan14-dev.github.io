@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digit Oracle: Phone Luck</title>
+<meta name="description" content="Check if a phone number is lucky: Eight-Pole number energy plus two I Ching hexagram readings (last 6 and last 10 digits). Free, with a one-time lifetime unlock.">
+<meta property="og:title" content="Digit Oracle: Phone Luck">
+<meta property="og:description" content="Is your phone number lucky? Number energy and I Ching hexagram readings.">
+<meta property="og:image" content="https://anhphan14-dev.github.io/digitoracle/img/feature-graphic.png">
+<link rel="icon" href="icon-512.png">
+<style>
+  :root {
+    --gold: #ffc83d; --cyan: #4fd8ff; --violet: #2a1d6e; --night: #0b0a1c;
+    --bg: #f5f4fb; --fg: #1a1636; --muted: #5a5478; --card: #ffffff; --line: #e0dcef;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f0d24; --fg: #efeaff; --muted: #a8a0c8; --card: #1c1a38; --line: #2e2a58; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: #5a3fd1; }
+  @media (prefers-color-scheme: dark) { a { color: var(--gold); } }
+  .hero { background: linear-gradient(170deg, var(--violet), var(--night)); color: #fff;
+          text-align: center; padding: 64px 16px 72px; }
+  .hero img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 10px 30px rgba(0,0,0,.35); }
+  .hero h1 { font-size: 2.6rem; margin: 20px 0 6px; line-height: 1.1; color: var(--gold); font-weight: 900; }
+  .hero p { margin: 0 auto; max-width: 580px; opacity: .92; font-size: 1.1rem; }
+  .rule { display: inline-flex; gap: 12px; margin-top: 20px; flex-wrap: wrap; justify-content: center; }
+  .rule span { border-radius: 12px; padding: 8px 16px; font-weight: 800; }
+  .rule .even { background: rgba(79,216,255,.15); color: var(--cyan); border: 1px solid rgba(79,216,255,.5); }
+  .rule .odd { background: rgba(255,200,61,.15); color: var(--gold); border: 1px solid rgba(255,200,61,.5); }
+  .btn { display: inline-block; margin-top: 28px; padding: 13px 26px; border-radius: 999px;
+         background: var(--gold); color: var(--night); font-weight: 800; text-decoration: none; }
+  .btn:hover { filter: brightness(1.08); }
+  main { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: -36px 0 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+          padding: 20px; box-shadow: 0 4px 18px rgba(0,0,0,.06); }
+  .card .emoji { font-size: 28px; }
+  .card h3 { margin: 8px 0 4px; font-size: 1.05rem; }
+  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  h2 { text-align: center; margin: 56px 0 20px; }
+  .shots { display: flex; gap: 16px; overflow-x: auto; padding: 4px 4px 16px; scroll-snap-type: x mandatory; }
+  .shots img { height: 460px; width: auto; border-radius: 18px; scroll-snap-align: center;
+               flex: none; box-shadow: 0 6px 22px rgba(0,0,0,.18); }
+  @media (max-width: 480px) { .shots img { height: 380px; } .hero h1 { font-size: 2.2rem; } }
+  footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 48px 16px 40px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="icon-512.png" alt="Digit Oracle icon">
+  <h1>Digit Oracle: Phone Luck</h1>
+  <p>Is your phone number lucky? Get a score from three classic methods: Eight-Pole number energy and I Ching hexagrams from the last 6 and last 10 digits.</p>
+  <br>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.anhrice.digitoracle">Get it on Google Play</a>
+</header>
+<main>
+  <section class="features">
+    <div class="card"><div class="emoji">⚡</div><h3>Number energy</h3><p>Every pair of digits falls into one of eight energy fields, four lucky and four unlucky. The ending pairs count the most.</p></div>
+    <div class="card"><div class="emoji">☯</div><h3>I Ching, last 6 digits</h3><p>A main hexagram, a moving line and a changed hexagram that shows where your luck is heading.</p></div>
+    <div class="card"><div class="emoji">🔟</div><h3>I Ching, last 10 digits</h3><p>The same reading on the whole number, for a steadier picture.</p></div>
+    <div class="card"><div class="emoji">📊</div><h3>Scores out of 10</h3><p>One overall score plus a score per method, with plain-English verdicts. Free for every number you check.</p></div>
+    <div class="card"><div class="emoji">🔓</div><h3>Lifetime unlock</h3><p>One payment, no subscription: full readings, wealth, career, love, family and health scores, compare two numbers, history, element match with your birth year, and no ads.</p></div>
+    <div class="card"><div class="emoji">🔒</div><h3>Private</h3><p>Numbers you check stay on your phone. No account. For entertainment and cultural interest only.</p></div>
+  </section>
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <img src="img/screen-01.png" alt="Home" loading="lazy">
+    <img src="img/screen-02.png" alt="Eight-Pole energy reading" loading="lazy">
+    <img src="img/screen-03.png" alt="I Ching last 6 digits" loading="lazy">
+    <img src="img/screen-04.png" alt="Full hexagram reading" loading="lazy">
+    <img src="img/screen-05.png" alt="Free version with locked reading" loading="lazy">
+    <img src="img/screen-06.png" alt="Compare two numbers" loading="lazy">
+  </div>
+</main>
+<footer>
+  <p><a href="privacy-policy.html">Privacy Policy</a> · <a href="mailto:tanh.naht@gmail.com">Contact</a></p>
+  <p><a href="../">More games &amp; apps from anhrice</a></p>
+  <p>© 2026 anhrice</p>
+</footer>
+</body>
+</html>
