@@ -257,7 +257,8 @@ if (typeof module !== 'undefined' && module.exports) module.exports = LPC_CORE;
 /* ───────── Config, storage, licence (Gumroad licence API) ───────── */
 const CFG = Object.assign({
   checkoutUrl: '',          // Gumroad product link (https://yourname.gumroad.com/l/xxxx)
-  productId: '',            // Gumroad product_id (Product > Content > licence key shown there)
+  productId: '',            // Gumroad product_id; only needed when verifyUrl is empty (direct call)
+  verifyUrl: '',            // Cloudflare Worker URL (web/worker/worker.js); empty = call Gumroad directly
   maxUses: 15,              // a key used more often than this (activations on many devices) is refused
   price: '$4.99',
   playUrl: 'https://play.google.com/store/apps/details?id=com.anhrice.digitoracle',
@@ -274,10 +275,12 @@ const LIC_API = 'https://api.gumroad.com/v2/licenses/verify';
 const REVALIDATE_MS = 7 * 24 * 3600 * 1000;
 
 async function licVerify(key, count) {
-  const res = await fetch(LIC_API, {
+  const params = { license_key: key, increment_uses_count: count ? 'true' : 'false' };
+  if (!CFG.verifyUrl) params.product_id = CFG.productId; // the Worker adds the product id itself
+  const res = await fetch(CFG.verifyUrl || LIC_API, {
     method: 'POST',
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-    body: new URLSearchParams({ product_id: CFG.productId, license_key: key, increment_uses_count: count ? 'true' : 'false' }).toString(),
+    body: new URLSearchParams(params).toString(),
   });
   return res.json();
 }
