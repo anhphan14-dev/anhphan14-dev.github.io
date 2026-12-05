@@ -1,0 +1,149 @@
+{
+ "version": 1,
+ "apps": [
+  {
+   "pkg": "com.anhrice.animalchess",
+   "name": "Animal Chess",
+   "tagline": "Jungle Battle",
+   "icon": "https://anhphan14-dev.github.io/animalchess/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.checkersking",
+   "name": "Checkers King",
+   "tagline": "Draughts Classic",
+   "icon": "https://anhphan14-dev.github.io/checkersking/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.chinesecheckers",
+   "name": "Chinese Checkers",
+   "tagline": "Star Marbles",
+   "icon": "https://anhphan14-dev.github.io/chinesecheckers/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.dominoduel",
+   "name": "Domino Duel",
+   "tagline": "Classic Dominoes",
+   "icon": "https://anhphan14-dev.github.io/dominoduel/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.dotsboxes",
+   "name": "Dots and Boxes",
+   "tagline": "Classic Pen Game",
+   "icon": "https://anhphan14-dev.github.io/dotsboxes/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.fangdenhut",
+   "name": "Fang den Hut",
+   "tagline": "Catch the Hat",
+   "icon": "https://anhphan14-dev.github.io/fangdenhut/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.flipchess",
+   "name": "Flip Chess",
+   "tagline": "Pincer Board Game",
+   "icon": "https://anhphan14-dev.github.io/flipchess/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.foxgeese",
+   "name": "Fox and Geese",
+   "tagline": "Classic Hunt",
+   "icon": "https://anhphan14-dev.github.io/foxgeese/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.hnefatafl",
+   "name": "Hnefatafl",
+   "tagline": "Viking Chess",
+   "icon": "https://anhphan14-dev.github.io/hnefatafl/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.laska",
+   "name": "Laska",
+   "tagline": "Stack Checkers",
+   "icon": "https://anhphan14-dev.github.io/laska/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.ninemensmorris",
+   "name": "Nine Men's Morris",
+   "tagline": "Mills Classic",
+   "icon": "https://anhphan14-dev.github.io/ninemensmorris/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.pegsolitaire",
+   "name": "Peg Solitaire",
+   "tagline": "Brain Puzzle",
+   "icon": "https://anhphan14-dev.github.io/pegsolitaire/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.salta",
+   "name": "Salta",
+   "tagline": "German Strategy Chess",
+   "icon": "https://anhphan14-dev.github.io/salta/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.shutthebox",
+   "name": "Shut the Box",
+   "tagline": "Dice Tiles",
+   "icon": "https://anhphan14-dev.github.io/shutthebox/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.solahseedi",
+   "name": "Solah Seedi",
+   "tagline": "Sixteen Soldiers",
+   "icon": "https://anhphan14-dev.github.io/solahseedi/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.tigersgoats",
+   "name": "Aadu Puli Aattam",
+   "tagline": "Tigers and Goats",
+   "icon": "https://anhphan14-dev.github.io/tigersgoats/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.tycooncity",
+   "name": "Tycoon City",
+   "tagline": "Property Board Game",
+   "icon": "https://anhphan14-dev.github.io/tycooncity/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.wolfsheep",
+   "name": "Wolf vs Sheep",
+   "tagline": "Meadow Chase",
+   "icon": "https://anhphan14-dev.github.io/wolfsheep/icon-512.png",
+   "group": "board",
+   "live": false
+  }
+ ]
+}
