@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fox and Geese: Classic Hunt</title>
+<meta name="description" content="Play Fox and Geese on the cross board against a smart AI. Be the fox or lead the geese. Classic, Diagonal and Small Pack. Offline.">
+<meta property="og:title" content="Fox and Geese: Classic Hunt">
+<meta property="og:description" content="Trap the fox, or hunt the geese.">
+<meta property="og:image" content="https://anhphan14-dev.github.io/foxgeese/img/feature-graphic.png">
+<link rel="icon" href="icon-512.png">
+<style>
+  :root { --gold: #ffb347; --gold-light: #ffffff; --accent: #c4560c; --night: #071a0e;
+    --bg: #f6f7ff; --fg: #141a3d; --muted: #4f5a7a; --card: #ffffff; --line: #e0e3f5; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0b1030; --fg: #f3f1ff; --muted: #a9b0d6; --card: #17204a; --line: #26306a; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--accent); }
+  @media (prefers-color-scheme: dark) { a { color: var(--gold); } }
+  .hero { background: radial-gradient(circle at 50% 30%, #2f7a43, #123d1f 55%, var(--night)); color: #fff; text-align: center; padding: 64px 16px 72px; }
+  .hero img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
+  .hero h1 { font-size: 2.6rem; margin: 20px 0 6px; line-height: 1.1; color: var(--gold-light); font-weight: 900; }
+  .hero p { margin: 0 auto; max-width: 560px; opacity: .92; font-size: 1.1rem; }
+  .btn { display: inline-block; margin-top: 28px; padding: 13px 26px; border-radius: 999px; background: var(--gold); color: #2a1606; font-weight: 800; text-decoration: none; }
+  main { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: -36px 0 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; box-shadow: 0 4px 18px rgba(0,0,0,.08); }
+  .card .emoji { font-size: 28px; }
+  .card h3 { margin: 8px 0 4px; font-size: 1.05rem; }
+  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  h2 { text-align: center; margin: 56px 0 20px; }
+  .shots { display: flex; gap: 16px; overflow-x: auto; padding: 4px 4px 16px; scroll-snap-type: x mandatory; }
+  .shots img { height: 380px; width: auto; border-radius: 18px; scroll-snap-align: center; flex: none; box-shadow: 0 6px 22px rgba(0,0,0,.2); }
+  @media (max-width: 480px) { .shots img { height: 220px; } .hero h1 { font-size: 2.2rem; } }
+  footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 48px 16px 40px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="icon-512.png" alt="Fox and Geese icon">
+  <h1>Fox and Geese: Classic Hunt</h1>
+  <p>The classic hunt on the cross-shaped board. Play the cunning fox or the marching geese against a smart AI.</p>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.anhrice.foxgeese">Get it on Google Play</a>
+</header>
+<main>
+  <section class="features">
+    <div class="card"><div class="emoji">🦊</div><h3>Play either side</h3><p>Be the fox that jumps over geese, or the flock that must corner it. Each side plays very differently.</p></div>
+    <div class="card"><div class="emoji">🪿</div><h3>3 variants</h3><p>Classic Hunt with 13 geese, Diagonal Hunt with 17 geese and diagonal lines, and the tricky Small Pack with 9.</p></div>
+    <div class="card"><div class="emoji">🧠</div><h3>Smart AI</h3><p>Four levels from Easy to Impossible, hints and unlimited undo while you learn.</p></div>
+    <div class="card"><div class="emoji">🎯</div><h3>Simple rules</h3><p>Geese step up or sideways; the fox steps anywhere and jumps over a goose with an empty point behind it. Short tutorial included.</p></div>
+    <div class="card"><div class="emoji">🏆</div><h3>Trophies and themes</h3><p>Win streaks, 14 trophies and 7 board themes to unlock with coins. Works offline and free.</p></div>
+  </section>
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <img src="img/screen-01.png" alt="Main menu" loading="lazy">
+    <img src="img/screen-02.png" alt="Leading the geese" loading="lazy">
+    <img src="img/screen-03.png" alt="Playing the fox" loading="lazy">
+    <img src="img/screen-04.png" alt="Diagonal Hunt with a hint" loading="lazy">
+    <img src="img/screen-05.png" alt="Small Pack" loading="lazy">
+    <img src="img/screen-06.png" alt="Choose a variant" loading="lazy">
+    <img src="img/screen-07.png" alt="How to play: the fox jumps" loading="lazy">
+  </div></main>
+<footer>
+  <p><a href="privacy-policy.html">Privacy Policy</a> · <a href="mailto:tanh.naht@gmail.com">Contact</a></p>
+  <p><a href="../">More games &amp; apps from anhrice</a></p>
+  <p>© 2026 anhrice</p>
+</footer>
+</body>
+</html>
