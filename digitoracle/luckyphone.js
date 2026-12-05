@@ -384,6 +384,11 @@ const CSS = `
 .lpc .pair{display:grid;grid-template-columns:54px 1fr auto;gap:8px;padding:8px 0;border-top:1px solid var(--line);align-items:start}
 .lpc .pair:first-child{border-top:0}
 .lpc .pair b{font-size:17px}
+.lpc .pbar{position:relative;height:12px;margin:5px 0;background:rgba(0,0,0,.07);border-radius:6px}
+.lpc .pbar:after{content:"";position:absolute;left:50%;top:0;bottom:0;width:1.5px;background:var(--line)}
+.lpc .pbar i{position:absolute;top:0;bottom:0;border-radius:6px}
+.lpc .pbar i.up{left:50%;background:var(--gold);margin-left:0}
+.lpc .pbar i.dn{right:50%;background:#7a3ea0}
 .lpc .chk{display:flex;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
 .lpc .chk:first-child{border-top:0}
 .lpc .mark{flex:none;width:22px;height:22px;border-radius:50%;color:#fff;font-weight:900;text-align:center;line-height:22px;font-size:14px}
@@ -459,7 +464,7 @@ function startApp() {
     h += `<div class="flow">${flow.map((v) => `<span><b class="h t">${v >= 0 ? `<u class="up" style="height:${Math.max(4, v / max * 46)}px"></u>` : ''}</b><b class="h d">${v < 0 ? `<u class="dn" style="height:${Math.max(4, -v / max * 46)}px"></u>` : ''}</b></span>`).join('')}</div>`;
     h += `<p class="hint">${esc(T('Each bar is one pair of digits. Golden up = lucky, violet down = unlucky. The last bars count the most.'))}</p></div>`;
     if (!pro) return h + lock('Full energy reading', 'See a number-picking checklist, every pair in order, what each lucky and unlucky field means, and how the number matches your birth year.');
-    h += `<div class="card"><div class="lbl">${esc(T('PAIR BY PAIR'))}</div>${e.pairs.map((p) => { const f = LPC_CORE.FIELDS[p.field]; return `<div class="pair"><b>${p.text}</b><div><b style="color:${f.good ? '#1c7a43' : '#a8301d'}">${esc(T(f.name))}</b> <span class="hint">(${esc(f.alt)})</span><div class="hint" style="margin:0">${esc(T(f.meaning))}</div></div><div class="ev"><b>${LPC_CORE.energyValue(p) > 0 ? '+' : ''}${LPC_CORE.energyValue(p)}</b></div></div>`; }).join('')}<p class="hint">${esc(T('×1.5 strengthened by a 5   ×0.5 weakened by a 0'))}</p></div>`;
+    h += `<div class="card"><div class="lbl">${esc(T('PAIR BY PAIR'))}</div>${e.pairs.map((p) => { const f = LPC_CORE.FIELDS[p.field]; return `<div class="pair"><b>${p.text}</b><div><b style="color:${f.good ? '#1c7a43' : '#a8301d'}">${esc(T(f.name))}</b> <span class="hint">(${esc(f.alt)})</span><div class="pbar"><i class="${LPC_CORE.energyValue(p) >= 0 ? 'up' : 'dn'}" style="width:${Math.max(1.5, Math.min(100, Math.abs(LPC_CORE.energyValue(p)) / 4))}%"></i></div><div class="hint" style="margin:0">${esc(T(f.meaning))}</div></div><div class="ev"><b>${LPC_CORE.energyValue(p) > 0 ? '+' : ''}${LPC_CORE.energyValue(p)}</b></div></div>`; }).join('')}<p class="hint">${esc(T('×1.5 strengthened by a 5   ×0.5 weakened by a 0'))}</p></div>`;
     h += `<div class="card"><div class="lbl">${esc(T('NUMBER-PICKING CHECKLIST'))}</div>${LPC_CORE.checklistOf(r.digits, e).map((c) => `<div class="chk"><span class="mark" style="background:${c.status === 'pass' ? TONE_COLOR.good : c.status === 'warn' ? TONE_COLOR.mid : TONE_COLOR.bad}">${c.status === 'pass' ? '✓' : c.status === 'warn' ? '!' : '×'}</span><div><b>${esc(c.title)}</b><div class="hint" style="margin:0">${esc(c.text)}</div></div></div>`).join('')}</div>`;
     h += `<div class="card"><div class="lbl">${esc(T('ELEMENT MATCH'))}</div><div class="row"><input id="lpc-year" type="number" inputmode="numeric" placeholder="${esc(T('Birth year'))}" value="${esc(S.year)}" min="1900" max="2100"><button class="btn ghost" data-a="year">${esc(T('Check'))}</button></div>${(() => { const y = parseInt(S.year, 10); if (!(y >= 1900 && y <= 2100)) return `<p class="hint">${esc(T('Add your birth year on the home screen to see how this number fits you.'))}</p>`; const m = LPC_CORE.elementMatch(r.digits, y); return `<p style="margin-top:8px"><b>${esc(T('Number: {0}', [T(m.number)]))} · ${esc(T('Born {0}: {1}', [y, T(m.person)]))}</b></p><p style="color:${m.good ? '#1c7a43' : '#a8301d'}">${esc(m.text)}</p>`; })()}</div>`;
     return h;
