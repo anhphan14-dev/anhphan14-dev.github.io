@@ -152,6 +152,14 @@
    "icon": "https://anhphan14-dev.github.io/flagheist/icon-512.png",
    "group": "board",
    "live": false
+  },
+  {
+   "pkg": "com.anhrice.fit100",
+   "name": "Fit100",
+   "tagline": "100-day home workouts",
+   "icon": "https://anhphan14-dev.github.io/fit100/icon-512.png",
+   "group": "health",
+   "live": false
   }
  ]
 }
