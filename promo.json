@@ -144,6 +144,14 @@
    "icon": "https://anhphan14-dev.github.io/wolfsheep/icon-512.png",
    "group": "board",
    "live": false
+  },
+  {
+   "pkg": "com.anhrice.flagheist",
+   "name": "Flag Heist",
+   "tagline": "Capture the Flag",
+   "icon": "https://anhphan14-dev.github.io/flagheist/icon-512.png",
+   "group": "board",
+   "live": false
   }
  ]
 }
