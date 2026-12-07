@@ -160,6 +160,14 @@
    "icon": "https://anhphan14-dev.github.io/fit100/icon-512.png",
    "group": "health",
    "live": false
+  },
+  {
+   "pkg": "com.anhrice.hooponopono",
+   "name": "Hoʻoponopono",
+   "tagline": "Cleanse and heal",
+   "icon": "https://anhphan14-dev.github.io/hooponopono/icon-512.png",
+   "group": "health",
+   "live": false
   }
  ]
 }
