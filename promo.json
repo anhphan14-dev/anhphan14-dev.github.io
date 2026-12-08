@@ -200,6 +200,14 @@
    "icon": "https://anhphan14-dev.github.io/whoami/icon-512.png",
    "group": "health",
    "live": false
+  },
+  {
+   "pkg": "com.anhrice.connecticon",
+   "name": "Connect Icon",
+   "tagline": "Link Match",
+   "icon": "https://anhphan14-dev.github.io/connecticon/icon-512.png",
+   "group": "puzzle",
+   "live": false
   }
  ]
 }
