@@ -98,6 +98,14 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.rpsarena",
+   "name": "RPS Arena",
+   "tagline": "Rock Paper Scissors",
+   "icon": "https://anhphan14-dev.github.io/rpsarena/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.salta",
    "name": "Salta",
    "tagline": "German Strategy Chess",
