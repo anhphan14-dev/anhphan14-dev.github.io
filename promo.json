@@ -146,6 +146,14 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.sevensins",
+   "name": "7 Sins Arena",
+   "tagline": "Devour & Survive",
+   "icon": "https://anhphan14-dev.github.io/sevensins/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.flagheist",
    "name": "Flag Heist",
    "tagline": "Capture the Flag",
