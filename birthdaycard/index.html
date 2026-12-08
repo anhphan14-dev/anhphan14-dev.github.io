@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Birthday Card Maker &amp; Song</title>
+<meta name="description" content="Birthday Card Maker &amp; Song. Quick personality cards, a 20-sentence "I am" test, daily journal, Johari window and a shareable identity card.">
+<meta property="og:title" content="Birthday Card Maker &amp; Song">
+<meta property="og:description" content="Cards, invitations, cake, song and video for any birthday.">
+<meta property="og:image" content="https://anhphan14-dev.github.io/birthdaycard/img/feature-graphic.png">
+<link rel="icon" href="icon-512.png">
+<style>
+  :root { --gold: #ffd93d; --gold-light: #ffffff; --accent: #c2185b; --night: #0b1330;
+    --bg: #f6f7ff; --fg: #141a3d; --muted: #4f5a7a; --card: #ffffff; --line: #e0e3f5; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0b1030; --fg: #f3f1ff; --muted: #a9b0d6; --card: #17204a; --line: #26306a; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--accent); }
+  @media (prefers-color-scheme: dark) { a { color: var(--gold); } }
+  .hero { background: linear-gradient(160deg, #ff4fa3 0%, #9b2bd8 55%, #2e0f6b 100%); color: #fff; text-align: center; padding: 64px 16px 72px; }
+  .hero img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
+  .hero h1 { font-size: 2.6rem; margin: 20px 0 6px; line-height: 1.1; color: var(--gold-light); font-weight: 900; }
+  .hero p { margin: 0 auto; max-width: 560px; opacity: .92; font-size: 1.1rem; }
+  .btn { display: inline-block; margin-top: 28px; padding: 13px 26px; border-radius: 999px; background: var(--gold); color: #2a1606; font-weight: 800; text-decoration: none; }
+  main { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: -36px 0 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; box-shadow: 0 4px 18px rgba(0,0,0,.08); }
+  .card .emoji { font-size: 28px; }
+  .card h3 { margin: 8px 0 4px; font-size: 1.05rem; }
+  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  h2 { text-align: center; margin: 56px 0 20px; }
+  .shots { display: flex; gap: 16px; overflow-x: auto; padding: 4px 4px 16px; scroll-snap-type: x mandatory; }
+  .shots img { height: 380px; width: auto; border-radius: 18px; scroll-snap-align: center; flex: none; box-shadow: 0 6px 22px rgba(0,0,0,.2); }
+  @media (max-width: 480px) { .shots img { height: 220px; } .hero h1 { font-size: 2.2rem; } }
+  footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 48px 16px 40px; }
+</style>
+<body>
+<header class="hero">
+  <img src="icon-512.png" alt="Who Am I icon">
+  <h1>Birthday Card Maker &amp; Song</h1>
+  <p>Make a birthday unforgettable: beautiful cards, party invitations, a cake you light and blow out, the Happy Birthday song with a sing-along, and a mini birthday video. Just enter a name, a birthday date or an age, or all three.</p>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.anhrice.birthdaycard">Get it on Google Play</a>
+</header>
+<main>
+  <section class="features">
+    <div class="card"><div class="emoji">💌</div><h3>Birthday cards</h3><p>Four card layouts in 11 themes, five message tones, your own photo and text. Share as an image.</p></div>
+    <div class="card"><div class="emoji">🎟️</div><h3>Invitations</h3><p>Date, time, place and a note on a themed invitation, ready to send to your guests.</p></div>
+    <div class="card"><div class="emoji">🎂</div><h3>Cake &amp; candles</h3><p>A cake with your name and age as candles. Light them, make a wish and blow, then confetti!</p></div>
+    <div class="card"><div class="emoji">🎵</div><h3>Song &amp; video</h3><p>Happy Birthday as music box, piano or party, with karaoke lyrics that include the name, plus a one-minute birthday show.</p></div>
+    <div class="card"><div class="emoji">🌍</div><h3>English &amp; Vietnamese</h3><p>Private on your phone: no account, nothing uploaded. Free with an optional one-time Remove ads.</p></div>
+  </section>
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <img src="img/screen-01.png" alt="Home" loading="lazy">
+    <img src="img/screen-02.png" alt="Card" loading="lazy">
+    <img src="img/screen-03.png" alt="Big number card" loading="lazy">
+    <img src="img/screen-04.png" alt="Invitation" loading="lazy">
+    <img src="img/screen-05.png" alt="Cake" loading="lazy">
+    <img src="img/screen-06.png" alt="Song" loading="lazy">
+  </div></main>
+<footer>
+  <p><a href="privacy-policy.html">Privacy Policy</a> · <a href="mailto:tanh.naht@gmail.com">Contact</a></p>
+  <p><a href="../">More games &amp; apps from anhrice</a></p>
+  <p>© 2026 anhrice</p>
+</footer>
+</body>
+</html>

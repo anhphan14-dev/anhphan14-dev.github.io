@@ -194,6 +194,14 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.birthdaycard",
+   "name": "Birthday Card Maker",
+   "tagline": "Cards, cake and song",
+   "icon": "https://anhphan14-dev.github.io/birthdaycard/icon-512.png",
+   "group": "lifestyle",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.whoami",
    "name": "Who Am I",
    "tagline": "Self discovery",
