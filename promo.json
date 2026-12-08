@@ -202,6 +202,14 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.finddifference",
+   "name": "Find Difference Kids",
+   "tagline": "Spot It!",
+   "icon": "https://anhphan14-dev.github.io/finddifference/icon-512.png",
+   "group": "kids",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.connecticon",
    "name": "Connect Icon",
    "tagline": "Link Match",
