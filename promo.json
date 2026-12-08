@@ -162,6 +162,14 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.glyphworld",
+   "name": "Glyph World",
+   "tagline": "Evolve & Ascend",
+   "icon": "https://anhphan14-dev.github.io/glyphworld/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.flagheist",
    "name": "Flag Heist",
    "tagline": "Capture the Flag",
