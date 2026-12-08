@@ -114,6 +114,14 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.soulcourt",
+   "name": "Soul Court",
+   "tagline": "Heaven or Hell",
+   "icon": "https://anhphan14-dev.github.io/soulcourt/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.solahseedi",
    "name": "Solah Seedi",
    "tagline": "Sixteen Soldiers",
@@ -174,6 +182,14 @@
    "name": "Hoʻoponopono",
    "tagline": "Cleanse and heal",
    "icon": "https://anhphan14-dev.github.io/hooponopono/icon-512.png",
+   "group": "health",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.whoami",
+   "name": "Who Am I",
+   "tagline": "Self discovery",
+   "icon": "https://anhphan14-dev.github.io/whoami/icon-512.png",
    "group": "health",
    "live": false
   }
