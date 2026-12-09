@@ -130,6 +130,14 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.towerconquest",
+   "name": "Tower Conquest",
+   "tagline": "Nation Rush",
+   "icon": "https://anhphan14-dev.github.io/towerconquest/icon-512.png",
+   "group": "games",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.beastmerge",
    "name": "Beast Merge",
    "tagline": "Elemental Guardians",

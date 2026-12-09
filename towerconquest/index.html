@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tower Conquest: Nation Rush</title>
+<meta name="description" content="Tower Conquest: Nation Rush. Pick a real nation, drag troops from your towers and capture every tower on the map in this real-time strategy game. Offline.">
+<meta property="og:title" content="Tower Conquest: Nation Rush">
+<meta property="og:description" content="Pick your nation. Capture every tower.">
+<meta property="og:image" content="https://anhphan14-dev.github.io/towerconquest/img/feature-graphic.png">
+<link rel="icon" href="icon-512.png">
+<style>
+  :root { --gold: #ffb347; --gold-light: #ffffff; --accent: #176b6b; --night: #031a22;
+    --bg: #f6f7ff; --fg: #141a3d; --muted: #4f5a7a; --card: #ffffff; --line: #e0e3f5; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0b1030; --fg: #f3f1ff; --muted: #a9b0d6; --card: #17204a; --line: #26306a; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--accent); }
+  @media (prefers-color-scheme: dark) { a { color: var(--gold); } }
+  .hero { background: radial-gradient(circle at 50% 30%, #2e9c8a, #0a3a44 55%, var(--night)); color: #fff; text-align: center; padding: 64px 16px 72px; }
+  .hero img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
+  .hero h1 { font-size: 2.6rem; margin: 20px 0 6px; line-height: 1.1; color: var(--gold-light); font-weight: 900; }
+  .hero p { margin: 0 auto; max-width: 560px; opacity: .92; font-size: 1.1rem; }
+  .btn { display: inline-block; margin-top: 28px; padding: 13px 26px; border-radius: 999px; background: var(--gold); color: #2a1606; font-weight: 800; text-decoration: none; }
+  main { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: -36px 0 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; box-shadow: 0 4px 18px rgba(0,0,0,.08); }
+  .card .emoji { font-size: 28px; }
+  .card h3 { margin: 8px 0 4px; font-size: 1.05rem; }
+  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  h2 { text-align: center; margin: 56px 0 20px; }
+  .shots { display: flex; gap: 16px; overflow-x: auto; padding: 4px 4px 16px; scroll-snap-type: x mandatory; }
+  .shots img { height: 380px; width: auto; border-radius: 18px; scroll-snap-align: center; flex: none; box-shadow: 0 6px 22px rgba(0,0,0,.2); }
+  @media (max-width: 480px) { .shots img { height: 220px; } .hero h1 { font-size: 2.2rem; } }
+  footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 48px 16px 40px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="icon-512.png" alt="Tower Conquest icon">
+  <h1>Tower Conquest: Nation Rush</h1>
+  <p>Real-time tower capture strategy: pick a real nation, send your round little soldiers and take every tower on the map.</p>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.anhrice.towerconquest">Get it on Google Play</a>
+</header>
+<main>
+  <section class="features">
+    <div class="card"><div class="emoji">🏰</div><h3>Capture towers</h3><p>Drag from your tower to any other tower to send troops. Sweep over several of your towers to attack with all of them. Beat the garrison and the tower is yours, and it starts training soldiers for you.</p></div>
+    <div class="card"><div class="emoji">🌍</div><h3>48 real nations</h3><p>Play as Vietnam, Japan, France, Brazil, Egypt, Mongolia and dozens more. Every nation has its own flag and a passive trait: faster training, tougher towers, faster marching and more.</p></div>
+    <div class="card"><div class="emoji">⚔️</div><h3>Campaign, Skirmish, Daily</h3><p>36 campaign battles across Asia, Europe, the Middle East and Africa, the Americas, the Frozen North and the Pacific. Free-for-all skirmishes with up to 5 rival nations and a new Daily Battle every day.</p></div>
+    <div class="card"><div class="emoji">🗼</div><h3>Six tower types</h3><p>Huts, Keeps, Castles, Barracks, Guard Towers whose archers shoot passing enemies, and your Capital. Upgrade towers up to level 3.</p></div>
+    <div class="card"><div class="emoji">⚡</div><h3>Powers and 2.5D look</h3><p>Rally, Frost and Haste powers, funny round fighters with faces, hands and feet, and a 2.5D battlefield. Works offline and free to play.</p></div>
+  </section>
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <img src="img/screen-01.png" alt="Main menu" loading="lazy">
+    <img src="img/screen-02.png" alt="Battle" loading="lazy">
+    <img src="img/screen-03.png" alt="Dragging troops" loading="lazy">
+    <img src="img/screen-04.png" alt="Start of a battle" loading="lazy">
+    <img src="img/screen-05.png" alt="Campaign" loading="lazy">
+    <img src="img/screen-06.png" alt="Choose a nation" loading="lazy">
+  </div></main>
+<footer>
+  <p><a href="privacy-policy.html">Privacy Policy</a> · <a href="mailto:tanh.naht@gmail.com">Contact</a></p>
+  <p><a href="../">More games &amp; apps from anhrice</a></p>
+  <p>© 2026 anhrice</p>
+</footer>
+</body>
+</html>
