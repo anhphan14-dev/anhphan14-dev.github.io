@@ -218,6 +218,14 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.studylab",
+   "name": "Study Lab",
+   "tagline": "Learn smarter",
+   "icon": "https://anhphan14-dev.github.io/studylab/icon-512.png",
+   "group": "health",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.whoami",
    "name": "Who Am I",
    "tagline": "Self discovery",
