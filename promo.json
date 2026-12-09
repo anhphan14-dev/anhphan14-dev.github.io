@@ -130,6 +130,14 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.beastmerge",
+   "name": "Beast Merge",
+   "tagline": "Elemental Guardians",
+   "icon": "https://anhphan14-dev.github.io/beastmerge/icon-512.png",
+   "group": "games",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.solahseedi",
    "name": "Solah Seedi",
    "tagline": "Sixteen Soldiers",
