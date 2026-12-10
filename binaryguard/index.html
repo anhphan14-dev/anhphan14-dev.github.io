@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Binary Guard: Virus Idle</title>
+<meta name="description" content="A whole world made of 1s and 0s is under attack. Build programs, mine bits and stop every other character: the viruses. Idle game, works offline.">
+<meta property="og:title" content="Binary Guard: Virus Idle">
+<meta property="og:description" content="Only 1 and 0 are friends. Everything else is a virus.">
+<meta property="og:image" content="https://anhphan14-dev.github.io/antempire/img/feature-graphic.png"><link rel="icon" href="icon-512.png">
+<style>
+  :root { --gold: #39ff88; --accent: #00875a; --night: #020b06;
+    --bg: #f2fbf5; --fg: #05200f; --muted: #46604f; --card: #ffffff; --line: #cfe8d7; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #020b06; --fg: #e8fff0; --muted: #8fb59d; --card: #05200f; --line: #0f3d1f; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--accent); }
+  @media (prefers-color-scheme: dark) { a { color: var(--gold); } }
+  .hero { background: radial-gradient(circle at 50% 28%, #0b8a46, #053d1d 50%, var(--night) 90%); color: #fff; text-align: center; padding: 64px 16px 72px; }
+  .hero img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 0 40px rgba(57,255,136,.7); }
+  .hero h1 { font-size: 2.6rem; margin: 20px 0 6px; line-height: 1.1; font-weight: 900; text-shadow: 0 0 22px rgba(0,40,15,.85); }
+  .hero p { margin: 0 auto; max-width: 560px; font-size: 1.1rem; text-shadow: 0 1px 6px rgba(0,30,10,.7); }
+  .btn { display: inline-block; margin-top: 28px; padding: 13px 26px; border-radius: 999px; background: #020b06; color: var(--gold); font-weight: 800; text-decoration: none; }
+  main { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: -36px 0 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; box-shadow: 0 4px 18px rgba(0,0,0,.08); }
+  .card .emoji { font-size: 28px; }
+  .card h3 { margin: 8px 0 4px; font-size: 1.05rem; }
+  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  h2 { text-align: center; margin: 56px 0 20px; }
+  .shots { display: flex; gap: 16px; overflow-x: auto; padding: 4px 4px 16px; scroll-snap-type: x mandatory; }
+  .shots img { height: 460px; width: auto; border-radius: 18px; scroll-snap-align: center; flex: none; box-shadow: 0 6px 22px rgba(0,0,0,.2); }
+  @media (max-width: 480px) { .shots img { height: 380px; } .hero h1 { font-size: 2.2rem; } }
+  footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 48px 16px 40px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="icon-512.png" alt="Binary Guard icon">
+  <h1>Binary Guard: Virus Idle</h1>
+  <p>Your world is made of nothing but 1 and 0. Worms, trojans and ransomware are crawling in. Your programs fight on their own, even while you are away.</p>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.anhrice.binaryguard">Get it on Google Play</a>
+</header>
+<main>
+  <section class="features">
+    <div class="card"><div class="emoji">1️⃣</div><h3>A world of 1 and 0</h3>
+      <p>Every guard, bullet and wall is built from binary digits. Every other character is a virus.</p></div>
+    <div class="card"><div class="emoji">🛡️</div><h3>6 guard programs</h3>
+      <p>Bit Shooter, Zero Bomb, Byte Blaster, Firewall Ring, Binary Laser and the Kernel Cannon. They fire on their own.</p></div>
+    <div class="card"><div class="emoji">⛏️</div><h3>5 bit miners</h3>
+      <p>From the humble Bit Miner to the Quantum Core, which is a 1 and a 0 at the same time.</p></div>
+    <div class="card"><div class="emoji">🦠</div><h3>12 virus families</h3>
+      <p>Worms, trojans, spyware, ransomware, rootkits and more. A giant boss arrives every 10th wave. Decode them all in the Virus Dex.</p></div>
+    <div class="card"><div class="emoji">🔁</div><h3>Reboot for Root Keys</h3>
+      <p>Reboot the system for permanent bonuses and perks. Every number can also be read in binary.</p></div>
+    <div class="card"><div class="emoji">⏰</div><h3>Idle &amp; offline</h3>
+      <p>Your guards keep earning bits while the app is closed. Tap viruses, fire the Antivirus Scan and overclock for x2.</p></div>
+  </section>
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <img src="img/screen-01.png" alt="The first guards" loading="lazy">
+    <img src="img/screen-02.png" alt="A growing defense" loading="lazy">
+    <img src="img/screen-03.png" alt="Deep in the binary world" loading="lazy">
+  </div>
+</main>
+<footer>
+  <p><a href="privacy-policy.html">Privacy Policy</a> · <a href="mailto:tanh.naht@gmail.com">Contact</a></p>
+  <p><a href="../">More games &amp; apps from anhrice</a></p>
+  <p>© 2026 anhrice</p>
+</footer>
+</body>
+</html>
