@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rich Merge: Billionaire 2048</title>
+<meta name="description" content="Rich Merge: Billionaire 2048. Swipe to merge coins, bills, cars, houses and jets from $1 up to billionaire. 4 game modes, 15 medals, offline.">
+<meta property="og:title" content="Rich Merge: Billionaire 2048">
+<meta property="og:description" content="Merge your way from $1 to billionaire.">
+<meta property="og:image" content="https://anhphan14-dev.github.io/richmerge/img/feature-graphic.png">
+<link rel="icon" href="icon-512.png">
+<style>
+  :root { --gold: #ffb347; --gold-light: #ffffff; --accent: #0e8a4f; --night: #04281a;
+    --bg: #f6f7ff; --fg: #141a3d; --muted: #4f5a7a; --card: #ffffff; --line: #e0e3f5; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0b1030; --fg: #f3f1ff; --muted: #a9b0d6; --card: #17204a; --line: #26306a; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--accent); }
+  @media (prefers-color-scheme: dark) { a { color: var(--gold); } }
+  .hero { background: radial-gradient(circle at 50% 30%, #2fe08a, #0e8a4f 55%, var(--night)); color: #fff; text-align: center; padding: 64px 16px 72px; }
+  .hero img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
+  .hero h1 { font-size: 2.6rem; margin: 20px 0 6px; line-height: 1.1; color: var(--gold-light); font-weight: 900; }
+  .hero p { margin: 0 auto; max-width: 560px; opacity: .92; font-size: 1.1rem; }
+  .btn { display: inline-block; margin-top: 28px; padding: 13px 26px; border-radius: 999px; background: var(--gold); color: #2a1606; font-weight: 800; text-decoration: none; }
+  main { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: -36px 0 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; box-shadow: 0 4px 18px rgba(0,0,0,.08); }
+  .card .emoji { font-size: 28px; }
+  .card h3 { margin: 8px 0 4px; font-size: 1.05rem; }
+  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  h2 { text-align: center; margin: 56px 0 20px; }
+  .shots { display: flex; gap: 16px; overflow-x: auto; padding: 4px 4px 16px; scroll-snap-type: x mandatory; }
+  .shots img { height: 380px; width: auto; border-radius: 18px; scroll-snap-align: center; flex: none; box-shadow: 0 6px 22px rgba(0,0,0,.2); }
+  @media (max-width: 480px) { .shots img { height: 220px; } .hero h1 { font-size: 2.2rem; } }
+  footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 48px 16px 40px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="icon-512.png" alt="Rich Merge icon">
+  <h1>Rich Merge: Billionaire 2048</h1>
+  <p>The 2048 wealth game: merge equal assets from $1 all the way to billionaire.</p>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.anhrice.richmerge">Get it on Google Play</a>
+</header>
+<main>
+  <section class="features">
+    <div class="card"><div class="emoji">💰</div><h3>From $1 to billionaire</h3><p>Swipe to merge equal assets: coins, bills, gold, cars, houses, villas and jets, 24 tiers from $1 up to $1 trillion.</p></div>
+    <div class="card"><div class="emoji">🎮</div><h3>Four game modes</h3><p>Classic swipe, Place (tap to drop), 2-minute Blitz and 30 Goals levels with a move limit.</p></div>
+    <div class="card"><div class="emoji">📈</div><h3>Net worth and rank</h3><p>Your net worth is everything on the board. Climb from Broke to Millionaire, Billionaire and beyond.</p></div>
+    <div class="card"><div class="emoji">🏅</div><h3>15 medals</h3><p>Collect badges at every wealth milestone. Boards from 3x3 to 8x8.</p></div>
+    <div class="card"><div class="emoji">🔨</div><h3>Power-ups</h3><p>Undo, Smash and Upgrade help you out of a jam. Works offline and free to play.</p></div>
+  </section>
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <img src="img/screen-01.png" alt="Main menu" loading="lazy">
+    <img src="img/screen-02.png" alt="Classic mode" loading="lazy">
+    <img src="img/screen-03.png" alt="Place mode" loading="lazy">
+    <img src="img/screen-04.png" alt="Goals level" loading="lazy">
+    <img src="img/screen-05.png" alt="Goals levels" loading="lazy">
+  </div></main>
+<footer>
+  <p><a href="privacy-policy.html">Privacy Policy</a> · <a href="mailto:tanh.naht@gmail.com">Contact</a></p>
+  <p><a href="../">More games &amp; apps from anhrice</a></p>
+  <p>© 2026 anhrice</p>
+</footer>
+</body>
+</html>
