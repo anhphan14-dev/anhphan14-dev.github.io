@@ -234,6 +234,14 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.ngaytot",
+   "name": "Lịch Ngày Tốt",
+   "tagline": "Xem ngày tốt xấu",
+   "icon": "https://anhphan14-dev.github.io/ngaytot/icon-512.png",
+   "group": "health",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.whoami",
    "name": "Who Am I",
    "tagline": "Self discovery",
