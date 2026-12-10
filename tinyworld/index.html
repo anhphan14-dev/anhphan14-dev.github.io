@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiny World Idle: Giant Stomp</title>
+<meta name="description" content="Build a tiny world that earns coins by itself. Then a giant stomps it flat and you rebuild stronger. Cute idle game, works offline.">
+<meta property="og:title" content="Tiny World Idle: Giant Stomp">
+<meta property="og:description" content="Build. Get stomped. Rebuild stronger.">
+<meta property="og:image" content="https://anhphan14-dev.github.io/tinyworld/img/feature-graphic.png"><link rel="icon" href="icon-512.png">
+<style>
+  :root { --gold: #ffd84d; --accent: #2b7a3d; --night: #1f2a44;
+    --bg: #f3faf0; --fg: #172033; --muted: #55657a; --card: #ffffff; --line: #d9e8d4; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0e1522; --fg: #eef3fb; --muted: #9db0c8; --card: #19243a; --line: #2a3a58; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--accent); }
+  @media (prefers-color-scheme: dark) { a { color: var(--gold); } }
+  .hero { background: linear-gradient(180deg, #3e7bd8, #8ed0ff 62%, #ffe9b0); color: #fff; text-align: center; padding: 64px 16px 72px; }
+  .hero img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 0 40px rgba(255,255,255,.7); }
+  .hero h1 { font-size: 2.6rem; margin: 20px 0 6px; line-height: 1.1; font-weight: 900; text-shadow: 0 2px 0 #1f2a44, 0 0 22px rgba(20,40,90,.8); }
+  .hero p { margin: 0 auto; max-width: 560px; font-size: 1.1rem; text-shadow: 0 1px 6px rgba(20,40,90,.8); }
+  .btn { display: inline-block; margin-top: 28px; padding: 13px 26px; border-radius: 999px; background: #1f2a44; color: var(--gold); font-weight: 800; text-decoration: none; }
+  main { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: -36px 0 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; box-shadow: 0 4px 18px rgba(0,0,0,.08); }
+  .card .emoji { font-size: 28px; }
+  .card h3 { margin: 8px 0 4px; font-size: 1.05rem; }
+  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  h2 { text-align: center; margin: 56px 0 20px; }
+  .shots { display: flex; gap: 16px; overflow-x: auto; padding: 4px 4px 16px; scroll-snap-type: x mandatory; }
+  .shots img { height: 460px; width: auto; border-radius: 18px; scroll-snap-align: center; flex: none; box-shadow: 0 6px 22px rgba(0,0,0,.2); }
+  @media (max-width: 480px) { .shots img { height: 380px; } .hero h1 { font-size: 2.2rem; } }
+  footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 48px 16px 40px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="icon-512.png" alt="Tiny World Idle icon">
+  <h1>Tiny World Idle: Giant Stomp</h1>
+  <p>Your tiny people build, farm and trade all by themselves. Then a giant wanders by and does not look where he steps. Rebuild, and come back stronger.</p>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.anhrice.tinyworld">Get it on Google Play</a>
+</header>
+<main>
+  <section class="features">
+    <div class="card"><div class="emoji">🏘️</div><h3>A living tiny world</h3>
+      <p>Tents, huts, windmills, castles, sky docks and a moon gate. Watch your tiny villagers walk, work and wave.</p></div>
+    <div class="card"><div class="emoji">🦶</div><h3>Giants are coming</h3>
+      <p>Five giants wander by now and then. A warning bell rings, villagers panic, and then: stomp! Your world is flattened.</p></div>
+    <div class="card"><div class="emoji">✨</div><h3>Relics from the rubble</h3>
+      <p>Every stomp leaves relics that make all future worlds richer. Spend them on permanent perks like Stone Cellar and Head Start.</p></div>
+    <div class="card"><div class="emoji">📞</div><h3>Call a giant yourself</h3>
+      <p>Fancy a fresh start? Call a giant on purpose when the relic haul is worth it.</p></div>
+    <div class="card"><div class="emoji">🐦</div><h3>Treasure birds</h3>
+      <p>Tap the birds carrying coin sacks for a big bonus, and tap the world for extra coins.</p></div>
+    <div class="card"><div class="emoji">⏰</div><h3>Idle &amp; offline</h3>
+      <p>Your tiny people keep earning while the game is closed. No account needed, works offline.</p></div>
+  </section>
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <img src="img/screen-01.png" alt="A busy tiny world" loading="lazy">
+    <img src="img/screen-03.png" alt="The giant's boot is about to land" loading="lazy">
+    <img src="img/screen-06.png" alt="The world after the stomp" loading="lazy">
+    <img src="img/screen-10.png" alt="Relics and permanent perks" loading="lazy">
+  </div>
+</main>
+<footer>
+  <p><a href="privacy-policy.html">Privacy Policy</a> · <a href="mailto:tanh.naht@gmail.com">Contact</a></p>
+  <p><a href="../">More games &amp; apps from anhrice</a></p>
+  <p>© 2026 anhrice</p>
+</footer>
+</body>
+</html>
