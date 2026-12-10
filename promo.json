@@ -194,6 +194,14 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.glyphidle",
+   "name": "Glyph Idle",
+   "tagline": "Tap. Grow. Ascend.",
+   "icon": "https://anhphan14-dev.github.io/glyphidle/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.glyphworld",
    "name": "Glyph World",
    "tagline": "Evolve & Ascend",
@@ -248,7 +256,15 @@
    "icon": "https://anhphan14-dev.github.io/ngaytot/icon-512.png",
    "group": "health",
    "live": false
+  },  {
+   "pkg": "com.anhrice.ngaycuoihoi",
+   "name": "Ngày Cưới Hỏi",
+   "tagline": "Chọn ngày cưới, hợp tuổi",
+   "icon": "https://anhphan14-dev.github.io/ngaycuoihoi/icon-512.png",
+   "group": "health",
+   "live": false
   },
+
   {
    "pkg": "com.anhrice.whoami",
    "name": "Who Am I",
