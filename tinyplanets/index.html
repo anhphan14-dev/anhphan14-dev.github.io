@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tiny Planets: Wanderer Idle</title>
+<meta name="description" content="Walk around tiny planets, meet a rose, a fox, a king and more, and hop to the next world. A cozy idle game inspired by classic storybooks, works offline.">
+<meta property="og:title" content="Tiny Planets: Wanderer Idle">
+<meta property="og:description" content="Walk around tiny planets, spin them 360 degrees and hop to the next world. A cozy idle game.">
+<meta property="og:image" content="https://anhphan14-dev.github.io/tinyplanets/img/feature-graphic.png"><link rel="icon" href="icon-512.png">
+<style>
+  :root { --gold: #ffc928; --accent: #b85a00; --night: #3a1a05;
+    --bg: #fff8ef; --fg: #2a1608; --muted: #6e5440; --card: #ffffff; --line: #f0dfca; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #140b05; --fg: #fbf1e6; --muted: #c4a98f; --card: #24160c; --line: #3a2616; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--accent); }
+  @media (prefers-color-scheme: dark) { a { color: var(--gold); } }
+  .hero { background: radial-gradient(circle at 50% 28%, #ffd54f, #f57c00 45%, var(--night) 88%); color: #fff; text-align: center; padding: 64px 16px 72px; }
+  .hero img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 0 40px rgba(255,180,60,.7); }
+  .hero h1 { font-size: 2.6rem; margin: 20px 0 6px; line-height: 1.1; font-weight: 900; text-shadow: 0 0 22px rgba(70,25,0,.85); }
+  .hero p { margin: 0 auto; max-width: 560px; font-size: 1.1rem; text-shadow: 0 1px 6px rgba(60,20,0,.7); }
+  .btn { display: inline-block; margin-top: 28px; padding: 13px 26px; border-radius: 999px; background: #2a1608; color: var(--gold); font-weight: 800; text-decoration: none; }
+  main { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: -36px 0 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; box-shadow: 0 4px 18px rgba(0,0,0,.08); }
+  .card .emoji { font-size: 28px; }
+  .card h3 { margin: 8px 0 4px; font-size: 1.05rem; }
+  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  h2 { text-align: center; margin: 56px 0 20px; }
+  .shots { display: flex; gap: 16px; overflow-x: auto; padding: 4px 4px 16px; scroll-snap-type: x mandatory; }
+  .shots img { height: 460px; width: auto; border-radius: 18px; scroll-snap-align: center; flex: none; box-shadow: 0 6px 22px rgba(0,0,0,.2); }
+  @media (max-width: 480px) { .shots img { height: 380px; } .hero h1 { font-size: 2.2rem; } }
+  footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 48px 16px 40px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="icon-512.png" alt="Tiny Planets icon">
+  <h1>Tiny Planets: Wanderer Idle</h1>
+  <p>A little wanderer strolls around a tiny planet while wonder piles up. Spin the world with your finger, meet its curious residents and hop to the next planet.</p>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.anhrice.tinyplanets">Get it on Google Play</a>
+</header>
+<main>
+  <section class="features">
+    <div class="card"><div class="emoji">🌍</div><h3>Spin the planet</h3>
+      <p>The wanderer stands on top while the planet turns beneath him. Drag it a full 360 degrees and watch the sky drift by.</p></div>
+    <div class="card"><div class="emoji">🌹</div><h3>Curious residents</h3>
+      <p>Every planet has two landmarks: a proud rose, a lonely king, a wise fox, a sly snake, a lost airplane and its pilot, a river, a mountain, a house and more.</p></div>
+    <div class="card"><div class="emoji">🚀</div><h3>Hop to new worlds</h3>
+      <p>Gather enough wonder and jump to the next planet. Each world has its own colors, landmarks and a bigger journey ahead.</p></div>
+    <div class="card"><div class="emoji">⏰</div><h3>Idle &amp; offline</h3>
+      <p>Your wanderer keeps walking while the game is closed. Come back to find extra wonder waiting.</p></div>
+    <div class="card"><div class="emoji">📖</div><h3>Wanderer's Journal</h3>
+      <p>Collect every landmark in your journal and hear what each resident has to say when you pass by.</p></div>
+    <div class="card"><div class="emoji">🎒</div><h3>Simple &amp; cozy</h3>
+      <p>No timers to beat, no fail states. Optional ads, and a one-time purchase removes the full-screen ones.</p></div>
+  </section>
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <img src="img/screen-01.png" alt="The wanderer on the Home Asteroid" loading="lazy">
+    <img src="img/screen-02.png" alt="A fox and a rose on Foxwood" loading="lazy">
+    <img src="img/screen-03.png" alt="The Crash Site planet" loading="lazy">
+  </div>
+</main>
+<footer>
+  <p><a href="privacy-policy.html">Privacy Policy</a> · <a href="mailto:tanh.naht@gmail.com">Contact</a></p>
+  <p><a href="../">More games &amp; apps from anhrice</a></p>
+  <p>© 2026 anhrice</p>
+</footer>
+</body>
+</html>

@@ -130,6 +130,14 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.tinyplanets",
+   "name": "Tiny Planets",
+   "tagline": "Wanderer Idle",
+   "icon": "https://anhphan14-dev.github.io/tinyplanets/icon-512.png",
+   "group": "games",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.towerconquest",
    "name": "Tower Conquest",
    "tagline": "Nation Rush",
