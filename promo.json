@@ -194,6 +194,14 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.elemix",
+   "name": "Elemix",
+   "tagline": "Craft anything",
+   "icon": "https://anhphan14-dev.github.io/elemix/icon-512.png",
+   "group": "puzzle",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.glyphidle",
    "name": "Glyph Idle",
    "tagline": "Tap. Grow. Ascend.",
