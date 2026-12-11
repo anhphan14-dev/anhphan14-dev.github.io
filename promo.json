@@ -210,6 +210,14 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.decompose",
+   "name": "Decompose",
+   "tagline": "Break it down, survive",
+   "icon": "https://anhphan14-dev.github.io/decompose/icon-512.png",
+   "group": "puzzle",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.elemix",
    "name": "Elemix",
    "tagline": "Craft anything",
