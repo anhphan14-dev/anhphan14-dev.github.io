@@ -226,6 +226,22 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.cinderbirds",
+   "name": "Cinder Birds",
+   "tagline": "Sort. Sparkle. Reach the ball.",
+   "icon": "https://anhphan14-dev.github.io/cinderbirds/icon-512.png",
+   "group": "idle",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.librarybots",
+   "name": "Library Bots",
+   "tagline": "Shelve. Relax. Repeat.",
+   "icon": "https://anhphan14-dev.github.io/librarybots/icon-512.png",
+   "group": "idle",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.glyphidle",
    "name": "Glyph Idle",
    "tagline": "Tap. Grow. Ascend.",
