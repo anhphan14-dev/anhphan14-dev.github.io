@@ -202,6 +202,14 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.rubiksolve",
+   "name": "Rubik Solve 3D",
+   "tagline": "Twist cubes in 3D",
+   "icon": "https://anhphan14-dev.github.io/rubiksolve/icon-512.png",
+   "group": "puzzle",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.elemix",
    "name": "Elemix",
    "tagline": "Craft anything",

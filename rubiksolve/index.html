@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rubik Solve 3D: Cube Orbits</title>
+<meta name="description" content="Rubik Solve 3D: twist 2x2 to 7x7 cubes in smooth 3D, watch sticker orbit rings glide, get hints and learn notation. Offline, no ads.">
+<meta property="og:title" content="Rubik Solve 3D: Cube Orbits">
+<meta property="og:image" content="https://anhphan14-dev.github.io/rubiksolve/img/feature-graphic.png">
+<link rel="icon" href="icon-512.png">
+<style>
+  :root { --gold: #ffb347; --gold-light: #ffffff; --accent: #2b5fd9; --night: #12041f;
+    --bg: #f6f7ff; --fg: #141a3d; --muted: #4f5a7a; --card: #ffffff; --line: #e0e3f5; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0b1030; --fg: #f3f1ff; --muted: #a9b0d6; --card: #17204a; --line: #26306a; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--accent); }
+  @media (prefers-color-scheme: dark) { a { color: var(--gold); } }
+  .hero { background: linear-gradient(160deg, #1c2b5a 0%, #12183a 55%, #0b0d22 100%); color: #fff; text-align: center; padding: 64px 16px 72px; }
+  .hero img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
+  .hero h1 { font-size: 2.6rem; margin: 20px 0 6px; line-height: 1.1; color: var(--gold-light); font-weight: 900; }
+  .hero p { margin: 0 auto; max-width: 560px; opacity: .92; font-size: 1.1rem; }
+  .btn { display: inline-block; margin-top: 28px; padding: 13px 26px; border-radius: 999px; background: var(--gold); color: #2a1606; font-weight: 800; text-decoration: none; }
+  main { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: -36px 0 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; box-shadow: 0 4px 18px rgba(0,0,0,.08); }
+  .card .emoji { font-size: 28px; }
+  .card h3 { margin: 8px 0 4px; font-size: 1.05rem; }
+  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  h2 { text-align: center; margin: 56px 0 20px; }
+  .shots { display: flex; gap: 16px; overflow-x: auto; padding: 4px 4px 16px; scroll-snap-type: x mandatory; }
+  .shots img { height: 380px; width: auto; border-radius: 18px; scroll-snap-align: center; flex: none; box-shadow: 0 6px 22px rgba(0,0,0,.2); }
+  @media (max-width: 480px) { .shots img { height: 220px; } .hero h1 { font-size: 2.2rem; } }
+  footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 48px 16px 40px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="icon-512.png" alt="Rubik Solve 3D icon">
+  <h1>Rubik Solve 3D</h1>
+  <p>A smooth offline 3D twisty-cube playground, 2x2 to 7x7, with orbit rings that show where every sticker travels.</p>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.anhrice.rubiksolve">Get it on Google Play</a>
+</header>
+<main>
+  <section class="features">
+    <div class="card"><div class="emoji">🧊</div><h3>2x2 to 7x7 in real 3D</h3><p>Swipe any layer to turn it, drag the background to orbit the camera.</p></div>
+    <div class="card"><div class="emoji">🌀</div><h3>Orbit rings</h3><p>Every family of stickers is drawn as a ring of dots that glide as you turn. Tap a dot to find its sticker.</p></div>
+    <div class="card"><div class="emoji">💡</div><h3>Hints</h3><p>A glowing layer and arrow show the next move back to solved.</p></div>
+    <div class="card"><div class="emoji">⌨️</div><h3>Full notation</h3><p>U D L R F B, prime, double, wide and inner layers, M E S, x y z. Import and export algorithms.</p></div>
+    <div class="card"><div class="emoji">⏱️</div><h3>Timer and history</h3><p>Move history with undo, redo and time travel, best times per cube size.</p></div>
+    <div class="card"><div class="emoji">🎨</div><h3>Your style</h3><p>Classic, pastel, high-contrast and colorblind-friendly colors; glossy, matte or stickerless finish.</p></div>
+  </section>
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <img src="img/screen-01.png" alt="Home" loading="lazy">
+    <img src="img/screen-02.png" alt="3x3 cube" loading="lazy">
+    <img src="img/screen-03.png" alt="5x5 cube with hint and orbit rings" loading="lazy">
+  </div></main>
+<footer>
+  <p><a href="privacy-policy.html">Privacy Policy</a> · <a href="mailto:tanh.naht@gmail.com">Contact</a></p>
+  <p><a href="../">More games &amp; apps from anhrice</a></p>
+  <p>© 2026 anhrice</p>
+</footer>
+</body>
+</html>
