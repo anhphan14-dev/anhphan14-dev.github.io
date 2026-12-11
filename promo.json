@@ -234,6 +234,14 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.cupidarcher",
+   "name": "Cupid Archer",
+   "tagline": "Shoot love arrows. Match the city.",
+   "icon": "https://anhphan14-dev.github.io/cupidarcher/icon-512.png",
+   "group": "casual",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.librarybots",
    "name": "Library Bots",
    "tagline": "Shelve. Relax. Repeat.",
