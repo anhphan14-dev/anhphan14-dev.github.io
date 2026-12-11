@@ -194,6 +194,14 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.tessellate",
+   "name": "Tessellate",
+   "tagline": "Draw a tile, tile the wall",
+   "icon": "https://anhphan14-dev.github.io/tessellate/icon-512.png",
+   "group": "puzzle",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.elemix",
    "name": "Elemix",
    "tagline": "Craft anything",
