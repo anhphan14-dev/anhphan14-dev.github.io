@@ -194,6 +194,14 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.diamondsplix",
+   "name": "Diamond Splix",
+   "tagline": "Territory Arena",
+   "icon": "https://anhphan14-dev.github.io/diamondsplix/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.voideater",
    "name": "Void Eater",
    "tagline": "Black Hole Arena",
