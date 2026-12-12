@@ -194,6 +194,14 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.voideater",
+   "name": "Void Eater",
+   "tagline": "Black Hole Arena",
+   "icon": "https://anhphan14-dev.github.io/voideater/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.sevensins",
    "name": "7 Sins Arena",
    "tagline": "Devour & Survive",
