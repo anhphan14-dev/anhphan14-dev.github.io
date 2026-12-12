@@ -194,6 +194,14 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.honeysplix",
+   "name": "Honey Splix",
+   "tagline": "Bee Hive Arena",
+   "icon": "https://anhphan14-dev.github.io/honeysplix/icon-512.png",
+   "group": "board",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.diamondsplix",
    "name": "Diamond Splix",
    "tagline": "Territory Arena",
