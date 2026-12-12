@@ -2,6 +2,14 @@
  "version": 1,
  "apps": [
   {
+   "pkg": "com.anhrice.infiniterooms",
+   "name": "Infinite Rooms",
+   "tagline": "108 Secrets",
+   "icon": "https://anhphan14-dev.github.io/infiniterooms/icon-512.png",
+   "group": "games",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.animalchess",
    "name": "Animal Chess",
    "tagline": "Jungle Battle",
