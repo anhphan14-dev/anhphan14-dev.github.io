@@ -360,6 +360,14 @@
    "icon": "https://anhphan14-dev.github.io/connecticon/icon-512.png",
    "group": "puzzle",
    "live": false
+  },
+  {
+   "pkg": "com.anhrice.tribeconquest",
+   "name": "Tribe Conquest",
+   "tagline": "Stone Age War",
+   "icon": "https://anhphan14-dev.github.io/tribeconquest/icon-512.png",
+   "group": "games",
+   "live": false
   }
  ]
 }
