@@ -314,6 +314,14 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.pilatesflow",
+   "name": "Pilates Flow",
+   "tagline": "100-day home Pilates",
+   "icon": "https://anhphan14-dev.github.io/pilatesflow/icon-512.png",
+   "group": "health",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.hooponopono",
    "name": "Hoʻoponopono",
    "tagline": "Cleanse and heal",
