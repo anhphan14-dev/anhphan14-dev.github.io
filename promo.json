@@ -392,6 +392,14 @@
    "icon": "https://anhphan14-dev.github.io/tribeconquest/icon-512.png",
    "group": "games",
    "live": false
+  },
+  {
+   "pkg": "com.anhrice.whirlpoolfeast",
+   "name": "Whirlpool Feast",
+   "tagline": "Chill IO",
+   "icon": "https://anhphan14-dev.github.io/whirlpoolfeast/icon-512.png",
+   "group": "games",
+   "live": false
   }
  ]
 }
