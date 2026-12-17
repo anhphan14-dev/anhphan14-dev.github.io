@@ -322,6 +322,14 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.yoga100",
+   "name": "Yoga100",
+   "tagline": "100-day home yoga",
+   "icon": "https://anhphan14-dev.github.io/yoga100/icon-512.png",
+   "group": "health",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.hooponopono",
    "name": "Hoʻoponopono",
    "tagline": "Cleanse and heal",
