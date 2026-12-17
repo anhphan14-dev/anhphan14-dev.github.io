@@ -6,56 +6,123 @@
 <title>Light Up io: Dark Night</title>
 <meta name="description" content="Light Up io: a dark-map .io game. Close lantern loops to claim land, cut rival cables and trap wolves before dawn.">
 <meta property="og:title" content="Light Up io: Dark Night">
+<meta property="og:description" content="Be the lantern. Close loops, light the land, outsmart the wolves.">
+<meta property="og:image" content="https://anhphan14-dev.github.io/lightupio/icon-512.png">
+<meta name="theme-color" content="#070a1a">
 <link rel="icon" href="icon-512.png">
 <style>
-  :root { --gold: #ffb547; --gold-light: #ffffff; --accent: #0f7f9a; --night: #2a1206;
-    --bg: #f6f7ff; --fg: #141a3d; --muted: #4f5a7a; --card: #ffffff; --line: #e0e3f5; }
-  @media (prefers-color-scheme: dark) { :root { --bg: #0b1030; --fg: #f3f1ff; --muted: #a9b0d6; --card: #17204a; --line: #26306a; } }
+  :root { --gold:#ffb547; --gold2:#ffd58a; --red:#ff3b4e; --night:#070a1a; --panel:#111836; --line:#2a3358; --fg:#f4f1e8; --muted:#a9b0d6; }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  a { color: var(--accent); }
-  @media (prefers-color-scheme: dark) { a { color: var(--gold); } }
-  .hero { background: linear-gradient(160deg, #3a2a10 0%, #131a3a 55%, #070a1a 100%); color: #fff; text-align: center; padding: 64px 16px 72px; }
-  .hero img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
-  .hero h1 { font-size: 2.6rem; margin: 20px 0 6px; line-height: 1.1; color: var(--gold-light); font-weight: 900; }
-  .hero p { margin: 0 auto; max-width: 560px; opacity: .92; font-size: 1.1rem; }
-  .btn { display: inline-block; margin-top: 28px; padding: 13px 26px; border-radius: 999px; background: var(--gold); color: #070a1a; font-weight: 800; text-decoration: none; }
-  main { max-width: 960px; margin: 0 auto; padding: 0 16px; }
-  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: -36px 0 0; }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; box-shadow: 0 4px 18px rgba(0,0,0,.08); }
-  .card .emoji { font-size: 28px; }
-  .card h3 { margin: 8px 0 4px; font-size: 1.05rem; }
-  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
-  h2 { text-align: center; margin: 56px 0 20px; }
-  .shots { display: flex; gap: 16px; overflow-x: auto; padding: 4px 4px 16px; scroll-snap-type: x mandatory; }
-  .shots img { height: 380px; width: auto; border-radius: 18px; scroll-snap-align: center; flex: none; box-shadow: 0 6px 22px rgba(0,0,0,.2); }
-  @media (max-width: 480px) { .shots img { height: 220px; } .hero h1 { font-size: 2.2rem; } }
-  footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 48px 16px 40px; }
+  html { scroll-behavior: smooth; }
+  body { margin:0; background:var(--night); color:var(--fg); font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; overflow-x:hidden; }
+  a { color:var(--gold); }
+  .hero { position:relative; text-align:center; padding:72px 16px 110px; overflow:hidden;
+    background: radial-gradient(ellipse 60% 55% at 50% 30%, rgba(255,160,70,.55), rgba(120,50,80,.35) 45%, transparent 75%), linear-gradient(180deg,#1a1030 0%,#070a1a 100%); }
+  .rays { position:absolute; left:50%; top:200px; width:1400px; height:1400px; margin:-700px 0 0 -700px; pointer-events:none;
+    background: repeating-conic-gradient(from 0deg, rgba(255,213,138,.13) 0 6deg, transparent 6deg 24deg);
+    -webkit-mask: radial-gradient(circle, #000 0, transparent 60%); mask: radial-gradient(circle, #000 0, transparent 60%);
+    animation: spin 90s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .fly { position:absolute; width:5px; height:5px; border-radius:50%; background:var(--gold2); box-shadow:0 0 10px 3px rgba(255,213,138,.7); opacity:0; animation: float 9s ease-in-out infinite; }
+  @keyframes float { 0%{opacity:0; transform:translateY(40px)} 20%,70%{opacity:.9} 100%{opacity:0; transform:translateY(-160px) translateX(30px)} }
+  .eyes { position:absolute; display:flex; gap:14px; opacity:0; animation: blink 7s ease-in-out infinite; }
+  .eyes i { width:16px; height:8px; border-radius:50%; background:#ff7c88; box-shadow:0 0 14px 5px rgba(255,59,78,.8); }
+  @keyframes blink { 0%,100%{opacity:0} 15%,55%{opacity:1} 60%{opacity:0} }
+  .hero > * { position:relative; }
+  .icon { width:148px; height:148px; border-radius:34px; box-shadow:0 0 60px rgba(255,170,70,.6), 0 14px 40px rgba(0,0,0,.5); animation: bob 4s ease-in-out infinite; }
+  @keyframes bob { 50% { transform: translateY(-8px); } }
+  h1 { font-size:clamp(2.6rem,8vw,4.4rem); margin:22px 0 8px; line-height:1.05; font-weight:900; color:#fff; text-shadow:0 0 28px rgba(255,181,71,.85), 0 0 60px rgba(255,59,78,.35); }
+  .tag { margin:0 auto; max-width:560px; font-size:1.18rem; color:#f4e6cc; }
+  .cta { display:inline-block; margin-top:32px; padding:15px 34px; border-radius:14px; background:linear-gradient(#ffc766,#ffa733); color:#1a1004; font-weight:900; text-decoration:none; box-shadow:0 5px 0 #b8741a, 0 0 30px rgba(255,181,71,.55); transition:transform .15s; }
+  .cta:hover { transform:translateY(-2px); }
+  .cta:active { transform:translateY(3px); box-shadow:0 2px 0 #b8741a; }
+  .chips { margin-top:22px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap; }
+  .chips span { padding:5px 14px; border:1px solid var(--line); border-radius:999px; background:rgba(17,24,54,.7); font-size:.88rem; color:var(--muted); }
+  main { max-width:1040px; margin:0 auto; padding:0 16px; }
+  h2 { text-align:center; font-size:clamp(1.7rem,4vw,2.3rem); margin:72px 0 8px; color:var(--gold2); }
+  .sub { text-align:center; color:var(--muted); margin:0 auto 32px; max-width:560px; }
+  .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:18px; margin-top:-56px; position:relative; }
+  .step { background:var(--panel); border:1px solid var(--line); border-radius:18px; padding:22px; position:relative; }
+  .step b { position:absolute; top:-16px; left:20px; width:34px; height:34px; border-radius:50%; background:var(--gold); color:#1a1004; display:grid; place-items:center; font-weight:900; box-shadow:0 0 18px rgba(255,181,71,.6); }
+  .step h3 { margin:8px 0 4px; }
+  .step p { margin:0; color:var(--muted); font-size:.95rem; }
+  .features { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; }
+  .card { background:linear-gradient(160deg,#151d44,#0d1230); border:1px solid var(--line); border-radius:18px; padding:22px; transition:transform .2s, border-color .2s; }
+  .card:hover { transform:translateY(-4px); border-color:var(--gold); }
+  .card .e { font-size:30px; }
+  .card h3 { margin:8px 0 4px; font-size:1.08rem; }
+  .card p { margin:0; color:var(--muted); font-size:.95rem; }
+  .nights { display:flex; gap:12px; overflow-x:auto; padding:6px 2px 14px; justify-content:center; flex-wrap:wrap; }
+  .night { flex:1 1 150px; max-width:190px; padding:16px; border-radius:16px; text-align:center; border:1px solid var(--line); background:var(--panel); }
+  .night .e { font-size:30px; } .night h4 { margin:6px 0 2px; } .night small { color:var(--muted); }
+  .night:last-child { border-color:var(--red); box-shadow:0 0 22px rgba(255,59,78,.3); }
+  .shots { display:flex; gap:22px; overflow-x:auto; padding:10px 8px 24px; scroll-snap-type:x mandatory; justify-content:safe center; }
+  .phone { flex:none; scroll-snap-align:center; padding:9px; border-radius:34px; background:#1b2147; border:2px solid #2d376b; box-shadow:0 14px 40px rgba(0,0,0,.55), 0 0 30px rgba(255,181,71,.12); }
+  .phone img { display:block; height:440px; width:auto; border-radius:25px; }
+  @media (max-width:520px){ .phone img{ height:300px; } .icon{ width:120px; height:120px; } }
+  .final { text-align:center; margin:80px 0 0; padding:56px 16px; border-radius:24px; background:radial-gradient(ellipse at 50% 0%, rgba(255,160,70,.35), transparent 70%), var(--panel); border:1px solid var(--line); }
+  .final h2 { margin-top:0; }
+  footer { text-align:center; color:var(--muted); font-size:.9rem; padding:48px 16px 40px; }
 </style>
 </head>
 <body>
 <header class="hero">
-  <img src="icon-512.png" alt="Light Up io icon">
+  <div class="rays"></div>
+  <span class="fly" style="left:12%;top:60%;animation-delay:0s"></span>
+  <span class="fly" style="left:28%;top:78%;animation-delay:2s"></span>
+  <span class="fly" style="left:70%;top:70%;animation-delay:4s"></span>
+  <span class="fly" style="left:86%;top:55%;animation-delay:1s"></span>
+  <span class="fly" style="left:50%;top:88%;animation-delay:5s"></span>
+  <span class="eyes" style="left:6%;bottom:60px"><i></i><i></i></span>
+  <span class="eyes" style="right:7%;bottom:110px;animation-delay:3s"><i></i><i></i></span>
+  <img class="icon" src="icon-512.png" alt="Light Up io icon">
   <h1>Light Up io</h1>
-  <p>Light a lantern trail in the dark, close loops and claim land. Beware the wolves.</p>
-  <a class="btn" href="https://play.google.com/store/apps/details?id=com.anhrice.lightupio">Get it on Google Play</a>
+  <p class="tag">The map is pitch black. You are the lantern. Close loops, flood the dark with light, and beware the wolves.</p>
+  <a class="cta" href="https://play.google.com/store/apps/details?id=com.anhrice.lightupio">Get it on Google Play</a>
+  <div class="chips"><span>Free</span><span>Offline</span><span>English · Tiếng Việt</span><span>5 nights</span></div>
 </header>
 <main>
-  <section class="features">
-    <div class="card"><div class="emoji">🏮</div><h3>Be the lantern</h3><p>Walk through the dark and leave a glowing light cable. Close the loop to flood the land inside with warm light.</p></div>
-    <div class="card"><div class="emoji">🐺</div><h3>Wolves in the dark</h3><p>Red eyes watch from the shadows. Trap a wolf inside your loop, or stay out of its reach.</p></div>
-    <div class="card"><div class="emoji">✂️</div><h3>Cut their light</h3><p>Slice rival cables to send their lanterns dark. Guard your own, and keep an eye on your oil.</p></div>
-    <div class="card"><div class="emoji">🔥</div><h3>Flare</h3><p>Light up the area and send nearby wolves running when you are cornered.</p></div>
-    <div class="card"><div class="emoji">🌙</div><h3>5 nights</h3><p>Forest, Swamp, Snow, Ruins and Blood Moon Valley. Survive until dawn and see the whole map revealed.</p></div>
-    <div class="card"><div class="emoji">⬆️</div><h3>Upgrade and collect</h3><p>Upgrade oil, wick, flare, boots and home. Unlock 8 lantern skins. Daily Night, offline, English and Vietnamese.</p></div>
+  <section class="steps">
+    <div class="step"><b>1</b><h3>Walk into the dark</h3><p>Leave your safe land and a glowing light cable trails behind you.</p></div>
+    <div class="step"><b>2</b><h3>Close the loop</h3><p>Return home and everything inside floods with warm light. It is yours.</p></div>
+    <div class="step"><b>3</b><h3>Survive till dawn</h3><p>Cut rival cables, trap wolves, and finish the night with the most light.</p></div>
   </section>
+
+  <h2>Features</h2>
+  <p class="sub">A quick, tense .io game built for one-thumb play.</p>
+  <section class="features">
+    <div class="card"><div class="e">🏮</div><h3>Be the lantern</h3><p>Draw loops to claim land. The bigger the loop, the bigger the risk.</p></div>
+    <div class="card"><div class="e">🐺</div><h3>Wolves in the dark</h3><p>Red eyes watch from the shadows. Trap one inside your loop, or stay out of its reach.</p></div>
+    <div class="card"><div class="e">✂️</div><h3>Cut their light</h3><p>Slice rival cables to send their lanterns dark. Guard your own, and watch your oil.</p></div>
+    <div class="card"><div class="e">🔥</div><h3>Flare</h3><p>Light up the area and scare nearby wolves away when you are cornered.</p></div>
+    <div class="card"><div class="e">⬆️</div><h3>Upgrade and collect</h3><p>Upgrade oil, wick, flare, boots and home. Unlock 8 lantern skins.</p></div>
+    <div class="card"><div class="e">📅</div><h3>Daily Night</h3><p>A new shared map every day. Beat your own best.</p></div>
+  </section>
+
+  <h2>Five nights</h2>
+  <p class="sub">Each night is darker and the rivals are smarter.</p>
+  <div class="nights">
+    <div class="night"><div class="e">🌲</div><h4>Forest</h4><small>Easy start</small></div>
+    <div class="night"><div class="e">🐸</div><h4>Swamp</h4><small>Slippery</small></div>
+    <div class="night"><div class="e">❄️</div><h4>Snow</h4><small>Cold and quiet</small></div>
+    <div class="night"><div class="e">🏚️</div><h4>Ruins</h4><small>Wolves everywhere</small></div>
+    <div class="night"><div class="e">🌕</div><h4>Blood Moon</h4><small>Only the brave</small></div>
+  </div>
+
   <h2>Screenshots</h2>
   <div class="shots">
-    <img src="img/menu.png" alt="Home screen" loading="lazy">
-    <img src="img/play2.png" alt="Lantern trail and claimed land" loading="lazy">
-    <img src="img/shop.png" alt="Upgrades" loading="lazy">
-    <img src="img/skins.png" alt="Lantern skins" loading="lazy">
-  </div></main>
+    <div class="phone"><img src="img/play2.png" alt="Lantern trail and claimed land" loading="lazy"></div>
+    <div class="phone"><img src="img/play1.png" alt="Gameplay" loading="lazy"></div>
+    <div class="phone"><img src="img/shop.png" alt="Upgrades" loading="lazy"></div>
+    <div class="phone"><img src="img/skins.png" alt="Lantern skins" loading="lazy"></div>
+  </div>
+
+  <section class="final">
+    <h2>The dark is waiting</h2>
+    <p class="sub">Light your first loop tonight.</p>
+    <a class="cta" href="https://play.google.com/store/apps/details?id=com.anhrice.lightupio">Get it on Google Play</a>
+  </section>
+</main>
 <footer>
   <p><a href="privacy-policy.html">Privacy Policy</a> · <a href="mailto:tanh.naht@gmail.com">Contact</a></p>
   <p><a href="../">More games &amp; apps from anhrice</a></p>
