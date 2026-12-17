@@ -400,6 +400,14 @@
    "icon": "https://anhphan14-dev.github.io/whirlpoolfeast/icon-512.png",
    "group": "games",
    "live": false
+  },
+  {
+   "pkg": "com.anhrice.lightupio",
+   "name": "Light Up io",
+   "tagline": "Dark Night",
+   "icon": "https://anhphan14-dev.github.io/lightupio/icon-512.png",
+   "group": "games",
+   "live": false
   }
  ]
 }
