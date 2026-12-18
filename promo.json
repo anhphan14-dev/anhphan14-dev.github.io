@@ -432,6 +432,14 @@
    "icon": "https://anhphan14-dev.github.io/blockarrange/icon-512.png",
    "group": "puzzle",
    "live": false
+  },
+  {
+   "pkg": "com.anhrice.splatduel",
+   "name": "Splat Duel",
+   "tagline": "2 Player Turf War",
+   "icon": "https://anhphan14-dev.github.io/splatduel/icon-512.png",
+   "group": "games",
+   "live": false
   }
  ]
 }

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Splat Duel: 2 Player Turf War</title>
+<meta name="description" content="Splat Duel: a face-to-face paint duel for two players on one phone. Run, shoot paint and claim more turf than your rival. Solo vs bot too.">
+<meta property="og:title" content="Splat Duel: 2 Player Turf War">
+<meta property="og:description" content="One phone, two thumbs. Shoot, splat and claim the most turf!">
+<meta property="og:image" content="https://anhphan14-dev.github.io/splatduel/icon-512.png">
+<meta name="theme-color" content="#12132b">
+<link rel="icon" href="icon-512.png">
+<style>
+  :root { --pink:#ff4f9a; --cyan:#2ee6e0; --gold:#ffd34d; --bg:#12132b; --panel:#1d1f45; --line:#34387a; --fg:#f5f3ff; --muted:#a3a7d8; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; overflow-x:hidden; }
+  a { color:var(--cyan); }
+  .hero { position:relative; text-align:center; padding:72px 16px 110px; overflow:hidden;
+    background: radial-gradient(ellipse 50% 60% at 15% 30%, rgba(255,79,154,.45), transparent 70%), radial-gradient(ellipse 50% 60% at 85% 30%, rgba(46,230,224,.4), transparent 70%), linear-gradient(180deg,#1a1840 0%,#12132b 100%); }
+  .blob { position:absolute; border-radius:50%; opacity:.5; animation: bob 6s ease-in-out infinite; }
+  .b1 { width:90px; height:90px; background:var(--pink); left:6%; top:60%; }
+  .b2 { width:60px; height:60px; background:var(--cyan); right:8%; top:68%; animation-delay:2s; }
+  .b3 { width:44px; height:44px; background:var(--cyan); left:20%; top:18%; animation-delay:1s; }
+  .b4 { width:54px; height:54px; background:var(--pink); right:18%; top:14%; animation-delay:3s; }
+  @keyframes bob { 50% { transform: translateY(-14px); } }
+  .hero > * { position:relative; }
+  .icon { width:148px; height:148px; border-radius:34px; box-shadow:0 0 60px rgba(255,79,154,.5), 0 0 60px rgba(46,230,224,.3), 0 14px 40px rgba(0,0,0,.5); animation: bob 4s ease-in-out infinite; }
+  h1 { font-size:clamp(2.6rem,8vw,4.4rem); margin:22px 0 8px; line-height:1.05; font-weight:900; color:#fff; text-shadow:-3px 3px 0 var(--pink), 3px -3px 0 var(--cyan); }
+  .tag { margin:0 auto; max-width:560px; font-size:1.18rem; color:#e6e3ff; }
+  .cta { display:inline-block; margin-top:32px; padding:15px 34px; border-radius:16px; background:linear-gradient(#ff7cb6,#ff4f9a); color:#fff; font-weight:900; text-decoration:none; box-shadow:0 5px 0 #c21f6b, 0 0 30px rgba(255,79,154,.5); transition:transform .15s; }
+  .cta:hover { transform:translateY(-2px); }
+  .cta:active { transform:translateY(3px); box-shadow:0 2px 0 #c21f6b; }
+  .chips { margin-top:22px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap; }
+  .chips span { padding:5px 14px; border:1px solid var(--line); border-radius:999px; background:rgba(29,31,69,.8); font-size:.88rem; color:var(--muted); }
+  main { max-width:1040px; margin:0 auto; padding:0 16px; }
+  h2 { text-align:center; font-size:clamp(1.7rem,4vw,2.3rem); margin:72px 0 8px; color:var(--gold); }
+  .sub { text-align:center; color:var(--muted); margin:0 auto 32px; max-width:560px; }
+  .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:18px; margin-top:-56px; position:relative; }
+  .step { background:var(--panel); border:1px solid var(--line); border-radius:18px; padding:22px; position:relative; }
+  .step b { position:absolute; top:-16px; left:20px; width:34px; height:34px; border-radius:50%; background:var(--cyan); color:#12132b; display:grid; place-items:center; font-weight:900; }
+  .step h3 { margin:8px 0 4px; }
+  .step p { margin:0; color:var(--muted); font-size:.95rem; }
+  .features { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; }
+  .card { background:linear-gradient(160deg,#252859,#181a3d); border:1px solid var(--line); border-radius:18px; padding:22px; transition:transform .2s, border-color .2s; }
+  .card:hover { transform:translateY(-4px); border-color:var(--pink); }
+  .card .e { font-size:30px; }
+  .card h3 { margin:8px 0 4px; font-size:1.08rem; }
+  .card p { margin:0; color:var(--muted); font-size:.95rem; }
+  .shots { display:flex; gap:22px; overflow-x:auto; padding:10px 8px 24px; scroll-snap-type:x mandatory; justify-content:safe center; }
+  .phone { flex:none; scroll-snap-align:center; padding:9px; border-radius:34px; background:#1b1d47; border:2px solid #3a3f86; box-shadow:0 14px 40px rgba(0,0,0,.55), 0 0 30px rgba(255,79,154,.12); }
+  .phone img { display:block; height:440px; width:auto; border-radius:25px; }
+  @media (max-width:520px){ .phone img{ height:300px; } .icon{ width:120px; height:120px; } }
+  .final { text-align:center; margin:80px 0 0; padding:56px 16px; border-radius:24px; background:radial-gradient(ellipse at 50% 0%, rgba(255,79,154,.3), transparent 70%), var(--panel); border:1px solid var(--line); }
+  .final h2 { margin-top:0; }
+  footer { text-align:center; color:var(--muted); font-size:.9rem; padding:48px 16px 40px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span>
+  <img class="icon" src="icon-512.png" alt="Splat Duel icon">
+  <h1>Splat Duel</h1>
+  <p class="tag">Two players. One phone. Sit face to face, shoot paint and claim more turf than your rival.</p>
+  <a class="cta" href="https://play.google.com/store/apps/details?id=com.anhrice.splatduel">Get it on Google Play</a>
+  <div class="chips"><span>Free</span><span>Offline</span><span>English · Tiếng Việt</span><span>2 players or vs bot</span></div>
+</header>
+<main>
+  <section class="steps">
+    <div class="step"><b>1</b><h3>Drag to run and shoot</h3><p>Touch your half of the screen. Your blob runs and fires paint the way you drag.</p></div>
+    <div class="step"><b>2</b><h3>Paint the arena</h3><p>Every tile you cover is your turf. The golden middle counts double.</p></div>
+    <div class="step"><b>3</b><h3>Win 2 rounds</h3><p>40 seconds a round. Grab bombs, then go all-in during the last 8 seconds FRENZY.</p></div>
+  </section>
+
+  <h2>Features</h2>
+  <p class="sub">Party game rules: no setup, no menus, just play.</p>
+  <section class="features">
+    <div class="card"><div class="e">📱</div><h3>One phone, two players</h3><p>The top player's text is flipped so you both read everything sitting face to face.</p></div>
+    <div class="card"><div class="e">🤖</div><h3>Nobody around? Vs bot</h3><p>Play solo against a bot on Easy, Normal or Hard.</p></div>
+    <div class="card"><div class="e">🎨</div><h3>Ink rhythm</h3><p>Shooting uses ink. Stand on your own colour to refill, then charge again.</p></div>
+    <div class="card"><div class="e">💣</div><h3>Pickups</h3><p>Bomb, Rapid fire, Shield and Speed pop up mid-round to swing the match.</p></div>
+    <div class="card"><div class="e">🔥</div><h3>FRENZY finale</h3><p>Unlimited ink and a faster gun for the last 8 seconds. Comebacks are always possible.</p></div>
+    <div class="card"><div class="e">🗺️</div><h3>3 arenas</h3><p>Open Field, Cross Walls and Pillar Maze. Unlock by playing or watch one video.</p></div>
+  </section>
+
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <div class="phone"><img src="img/shot1.png" alt="Home screen" loading="lazy"></div>
+    <div class="phone"><img src="img/shot2.png" alt="Two players face to face" loading="lazy"></div>
+    <div class="phone"><img src="img/shot3.png" alt="Painting the arena" loading="lazy"></div>
+    <div class="phone"><img src="img/shot4.png" alt="Frenzy finale" loading="lazy"></div>
+    <div class="phone"><img src="img/shot5.png" alt="Pillar Maze arena" loading="lazy"></div>
+  </div>
+
+  <section class="final">
+    <h2>Rematch?</h2>
+    <p class="sub">Grab a friend. Loser buys coffee.</p>
+    <a class="cta" href="https://play.google.com/store/apps/details?id=com.anhrice.splatduel">Get it on Google Play</a>
+  </section>
+</main>
+<footer>
+  <p><a href="privacy-policy.html">Privacy Policy</a></p>
+  <p><a href="../">More games &amp; apps from anhrice</a></p>
+  <p>© 2026 anhrice</p>
+</footer>
+</body>
+</html>
