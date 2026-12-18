@@ -440,6 +440,14 @@
    "icon": "https://anhphan14-dev.github.io/splatduel/icon-512.png",
    "group": "games",
    "live": false
+  },
+  {
+   "pkg": "com.anhrice.pitchpotmaster",
+   "name": "Pitch Pot Master",
+   "tagline": "Toss. Swish. Master.",
+   "icon": "https://anhphan14-dev.github.io/pitchpotmaster/icon-512.png",
+   "group": "games",
+   "live": false
   }
  ]
 }
