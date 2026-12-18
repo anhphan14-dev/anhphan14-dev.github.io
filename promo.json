@@ -424,6 +424,22 @@
    "icon": "https://anhphan14-dev.github.io/tightspot/icon-512.png",
    "group": "games",
    "live": false
+  },
+  {
+   "pkg": "com.anhrice.blockarrange",
+   "name": "Block Arrange",
+   "tagline": "Puzzle Modes",
+   "icon": "https://anhphan14-dev.github.io/blockarrange/icon-512.png",
+   "group": "puzzle",
+   "live": false
   }
  ]
-}
+},
+  {
+   "pkg": "com.anhrice.blockarrange",
+   "name": "Block Arrange",
+   "tagline": "Puzzle Modes",
+   "icon": "https://anhphan14-dev.github.io/blockarrange/icon-512.png",
+   "group": "puzzle",
+   "live": false
+  }
