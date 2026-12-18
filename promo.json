@@ -416,6 +416,14 @@
    "icon": "https://anhphan14-dev.github.io/lightupio/icon-512.png",
    "group": "games",
    "live": false
+  },
+  {
+   "pkg": "com.anhrice.tightspot",
+   "name": "Tight Spot",
+   "tagline": "Parking Sim",
+   "icon": "https://anhphan14-dev.github.io/tightspot/icon-512.png",
+   "group": "games",
+   "live": false
   }
  ]
 }
