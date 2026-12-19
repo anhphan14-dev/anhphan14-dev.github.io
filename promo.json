@@ -456,6 +456,14 @@
    "icon": "https://anhphan14-dev.github.io/drawtosave/icon-512.png",
    "group": "games",
    "live": false
+  },
+  {
+   "pkg": "com.anhrice.tidyroom",
+   "name": "Tidy Room",
+   "tagline": "Sort. Tidy. Sparkle.",
+   "icon": "https://anhphan14-dev.github.io/tidyroom/icon-512.png",
+   "group": "games",
+   "live": false
   }
  ]
 }
