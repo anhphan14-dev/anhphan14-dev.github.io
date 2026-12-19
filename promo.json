@@ -472,6 +472,14 @@
    "icon": "https://anhphan14-dev.github.io/cutesudoku/icon-512.png",
    "group": "games",
    "live": false
+  },
+  {
+   "pkg": "com.anhrice.pairly",
+   "name": "Pairly",
+   "tagline": "Match. Pop. Relax.",
+   "icon": "https://anhphan14-dev.github.io/pairly/icon-512.png",
+   "group": "games",
+   "live": false
   }
  ]
 }
