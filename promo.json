@@ -360,7 +360,8 @@
    "icon": "https://anhphan14-dev.github.io/ngaytot/icon-512.png",
    "group": "health",
    "live": false
-  },  {
+  },
+  {
    "pkg": "com.anhrice.ngaycuoihoi",
    "name": "Ngày Cưới Hỏi",
    "tagline": "Chọn ngày cưới, hợp tuổi",
@@ -368,7 +369,6 @@
    "group": "health",
    "live": false
   },
-
   {
    "pkg": "com.anhrice.whoami",
    "name": "Who Am I",
@@ -446,6 +446,14 @@
    "name": "Pitch Pot Master",
    "tagline": "Toss. Swish. Master.",
    "icon": "https://anhphan14-dev.github.io/pitchpotmaster/icon-512.png",
+   "group": "games",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.drawtosave",
+   "name": "Draw to Save",
+   "tagline": "Draw. Shield. Rescue.",
+   "icon": "https://anhphan14-dev.github.io/drawtosave/icon-512.png",
    "group": "games",
    "live": false
   }
