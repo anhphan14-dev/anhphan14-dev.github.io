@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cozy Corner Cafe</title>
+<meta name="description" content="Cozy Corner Cafe: a relaxing idle cafe with cute animal guests, decor and regulars. Earns while you are away. Offline.">
+<meta property="og:title" content="Cozy Corner Cafe">
+<meta property="og:description" content="A relaxing idle cafe with cute animal guests.">
+<meta property="og:image" content="https://anhphan14-dev.github.io/cozycafe/img/feature-graphic.png">
+<link rel="icon" href="icon-512.png">
+<style>
+  :root { --gold: #ffd0a0; --gold-light: #ffffff; --accent: #c2566a; --night: #3a2018;
+    --bg: #fff6ea; --fg: #4a2f27; --muted: #8a5a3c; --card: #ffffff; --line: #f0d9b8; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #2a1a14; --fg: #fff1e0; --muted: #d9b898; --card: #3a2820; --line: #523a2e; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--accent); }
+  @media (prefers-color-scheme: dark) { a { color: var(--gold); } }
+  .hero { background: linear-gradient(#f9b48f, #e8808a 60%, #b85a78); color: #fff; text-align: center; padding: 64px 16px 72px; }
+  .hero img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
+  .hero h1 { font-size: 2.6rem; margin: 20px 0 6px; line-height: 1.1; color: var(--gold-light); font-weight: 900; }
+  .hero p { margin: 0 auto; max-width: 560px; opacity: .92; font-size: 1.1rem; }
+  .btn { display: inline-block; margin-top: 28px; padding: 13px 26px; border-radius: 999px; background: var(--gold); color: #2a1606; font-weight: 800; text-decoration: none; }
+  main { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: -36px 0 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; box-shadow: 0 4px 18px rgba(0,0,0,.08); }
+  .card .emoji { font-size: 28px; }
+  .card h3 { margin: 8px 0 4px; font-size: 1.05rem; }
+  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  h2 { text-align: center; margin: 56px 0 20px; }
+  .shots { display: flex; gap: 16px; overflow-x: auto; padding: 4px 4px 16px; scroll-snap-type: x mandatory; }
+  .shots img { height: 380px; width: auto; border-radius: 18px; scroll-snap-align: center; flex: none; box-shadow: 0 6px 22px rgba(0,0,0,.2); }
+  @media (max-width: 480px) { .shots img { height: 220px; } .hero h1 { font-size: 2.2rem; } }
+  footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 48px 16px 40px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="icon-512.png" alt="Cozy Corner Cafe icon">
+  <h1>Cozy Corner Cafe</h1>
+  <p>Cute animal guests walk in, your baristas make their orders and the coins keep coming, even while you are away. Tap glowing orders for perfect-serve combos, grow your menu from espresso to the Golden Sundae, decorate every corner and collect twelve crowned regulars.</p>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.anhrice.cozycafe">Get it on Google Play</a>
+</header>
+<main>
+  <section class="features">
+    <div class="card"><div class="emoji">☕</div><h3>Tap for perfect serves</h3><p>Tap an order the moment it glows for bonus coins and a combo that climbs the scale. Or just sit back, baristas do it for you.</p></div>
+    <div class="card"><div class="emoji">🥐</div><h3>10 treats to unlock</h3><p>Espresso, milk tea, latte, croissants, cupcakes, cocoa, pancakes, matcha cake, macarons and the Golden Sundae.</p></div>
+    <div class="card"><div class="emoji">🛋️</div><h3>Decorate with love</h3><p>Eight corners, four looks each, and a sleeping cat you can pet. Cozier cafes get more guests and bigger tips.</p></div>
+    <div class="card"><div class="emoji">👑</div><h3>Collect regulars</h3><p>Twelve crowned regulars pay triple and give a permanent income bonus.</p></div>
+    <div class="card"><div class="emoji">🌙</div><h3>Earns while away</h3><p>Grand Reopening, daily gifts and goals, fully offline. English and Tiếng Việt.</p></div>
+  </section>
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <img src="img/screen-01.png" alt="Serve guests" loading="lazy">
+    <img src="img/screen-02.png" alt="Hire staff" loading="lazy">
+    <img src="img/screen-03.png" alt="Decor" loading="lazy">
+    <img src="img/screen-04.png" alt="Regulars" loading="lazy">
+  </div></main>
+<footer>
+  <p><a href="privacy-policy.html">Privacy Policy</a></p>
+  <p><a href="../">More games &amp; apps from anhrice</a></p>
+  <p>© 2026 anhrice</p>
+</footer>
+</body>
+</html>
