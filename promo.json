@@ -464,6 +464,14 @@
    "icon": "https://anhphan14-dev.github.io/tidyroom/icon-512.png",
    "group": "games",
    "live": false
+  },
+  {
+   "pkg": "com.anhrice.cutesudoku",
+   "name": "Cute Sudoku",
+   "tagline": "Solve. Pop. Smile.",
+   "icon": "https://anhphan14-dev.github.io/cutesudoku/icon-512.png",
+   "group": "games",
+   "live": false
   }
  ]
 }
