@@ -330,6 +330,14 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.stridey",
+   "name": "Stridey",
+   "tagline": "Walk with your crew",
+   "icon": "https://anhphan14-dev.github.io/stridey/icon-512.png",
+   "group": "health",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.hooponopono",
    "name": "Hoʻoponopono",
    "tagline": "Cleanse and heal",

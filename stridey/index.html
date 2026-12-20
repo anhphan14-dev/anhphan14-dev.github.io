@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stridey: Walk with Your Crew</title>
+<meta name="description" content="Stridey: count your steps, walk with a friendly crew, clear a new city every week and boost it with 60-second workouts. Works offline.">
+<meta property="og:title" content="Stridey: Walk with Your Crew">
+<meta property="og:description" content="Walk with your crew. Boost in 60 seconds.">
+<meta name="theme-color" content="#DCEBDD">
+<meta property="og:image" content="https://anhphan14-dev.github.io/stridey/img/feature-graphic.png">
+<link rel="icon" href="icon-512.png">
+<style>
+  @font-face { font-family: "Fredoka"; src: url("fonts/Fredoka.ttf") format("truetype"); font-weight: 300 700; font-display: swap; }
+  :root { --cream: #F8F1E4; --pink: #DCEBDD; --choc: #2F4A3C; --terra: #E8704A;
+    --bg: var(--cream); --fg: var(--choc); --muted: #5E7A6A; --card: #FFFCF6; --line: var(--choc); --accent: #B5532B; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--accent); }
+  h1, h2, h3, .btn { font-family: "Fredoka", system-ui, sans-serif; font-weight: 600; }
+  .hero { background: var(--pink); color: var(--choc); text-align: center; padding: 64px 16px 80px; border-bottom: 2px solid var(--choc); }
+  .hero img { width: 112px; height: 112px; border-radius: 26px; border: 2px solid var(--choc); box-shadow: 0 5px 0 var(--choc); }
+  .hero h1 { font-size: 2.6rem; margin: 22px 0 8px; line-height: 1.1; }
+  .hero p { margin: 0 auto; max-width: 560px; font-size: 1.1rem; }
+  .btn { display: inline-block; margin-top: 28px; padding: 13px 28px; border-radius: 999px; background: var(--terra); color: var(--choc); border: 2px solid var(--choc); box-shadow: 0 4px 0 var(--choc); text-decoration: none; font-size: 1.1rem; }
+  .btn:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--choc); }
+  main { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: -40px 0 0; }
+  .card { background: var(--card); border: 2px solid var(--choc); border-radius: 20px; padding: 20px; box-shadow: 0 4px 0 var(--choc); }
+  .card .emoji { font-size: 28px; }
+  .card h3 { margin: 8px 0 4px; font-size: 1.15rem; }
+  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  h2 { text-align: center; margin: 56px 0 20px; font-size: 1.8rem; }
+  .shots { display: flex; gap: 16px; overflow-x: auto; padding: 4px 4px 16px; scroll-snap-type: x mandatory; }
+  .shots img { height: 380px; width: auto; border-radius: 18px; border: 2px solid var(--choc); scroll-snap-align: center; flex: none; }
+  @media (max-width: 480px) { .shots img { height: 220px; } .hero h1 { font-size: 2.2rem; } }
+  footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 48px 16px 40px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="icon-512.png" alt="Stridey icon">
+  <h1>Stridey: Walk with Your Crew</h1>
+  <p>Your phone counts your steps, a friendly crew walks beside you, and every cleared week takes you to a new city. Add a 60-second Boost for bonus steps.</p>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.anhrice.stridey">Get it on Google Play</a>
+</header>
+<main>
+  <section class="features">
+    <div class="card"><div class="emoji">👟</div><h3>Counts your steps</h3><p>Uses the step counter built into your phone. No account, no tracking server, works offline.</p></div>
+    <div class="card"><div class="emoji">👥</div><h3>Walk with a crew</h3><p>Four crew mates with their own walking style share a weekly league with you. Reach your share and the crew moves on.</p></div>
+    <div class="card"><div class="emoji">🌍</div><h3>World Walk</h3><p>Clear a leg every week to reach 40 cities, from Hanoi and Kyoto to Rome, Cape Town and Sydney.</p></div>
+    <div class="card"><div class="emoji">⚡</div><h3>60-second Boosts</h3><p>Six no-equipment routines with a stick-figure coach: Arm Sculpt, Leg Wake, Core Spark, Full Burn, Desk Reset and Walk Cool-down. Each earns bonus steps.</p></div>
+    <div class="card"><div class="emoji">🏅</div><h3>Badges and streaks</h3><p>Daily goal streaks, 19 badges, levels and a shareable weekly card.</p></div>
+  </section>
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <img src="img/screen-01.png" alt="Stridey screenshot 1" loading="lazy">
+    <img src="img/screen-02.png" alt="Stridey screenshot 2" loading="lazy">
+    <img src="img/screen-03.png" alt="Stridey screenshot 3" loading="lazy">
+    <img src="img/screen-04.png" alt="Stridey screenshot 4" loading="lazy">
+    <img src="img/screen-05.png" alt="Stridey screenshot 5" loading="lazy">
+  </div></main>
+<footer>
+  <p><a href="privacy-policy.html">Privacy Policy</a></p>
+  <p><a href="../">More apps &amp; games from anhrice</a></p>
+  <p>© 2026 anhrice</p>
+</footer>
+</body>
+</html>
