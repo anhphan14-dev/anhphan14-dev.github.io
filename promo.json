@@ -450,6 +450,14 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.smashfest",
+   "name": "Smash Fest",
+   "tagline": "Sling. Smash. Repeat.",
+   "icon": "https://anhphan14-dev.github.io/smashfest/icon-512.png",
+   "group": "games",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.pitchpotmaster",
    "name": "Pitch Pot Master",
    "tagline": "Toss. Swish. Master.",
