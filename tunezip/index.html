@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tunezip: Audio Cutter</title>
+<meta name="description" content="Cut ringtones, shrink and convert audio, and take the sound out of videos. Offline, no uploads.">
+<meta property="og:title" content="Tunezip: Audio Cutter">
+<meta property="og:description" content="Cut, shrink and convert audio.">
+<meta name="theme-color" content="#17132E">
+<meta property="og:image" content="https://anhphan14-dev.github.io/tunezip/img/feature-graphic.png">
+<link rel="icon" href="icon-512.png">
+<style>
+  @font-face { font-family: "Fredoka"; src: url("fonts/Fredoka.ttf") format("truetype"); font-weight: 300 700; font-display: swap; }
+  :root { --cream: #17132E; --pink: #221C45; --choc: #F4F1FF; --terra: #9C86FF;
+    --bg: var(--cream); --fg: var(--choc); --muted: #A9A3CC; --card: rgba(255,255,255,.07); --line: rgba(255,255,255,.2); --accent: #9C86FF; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--accent); }
+  h1, h2, h3, .btn { font-family: "Fredoka", system-ui, sans-serif; font-weight: 600; }
+  .hero { background: radial-gradient(ellipse at 80% 0%, #5b3fd0 0%, #221C45 60%); color: var(--choc); text-align: center; padding: 64px 16px 80px; border-bottom: 2px solid var(--choc); }
+  .hero img { width: 112px; height: 112px; border-radius: 26px; border: 1px solid var(--line); box-shadow: 0 0 30px rgba(139,92,255,.5); }
+  .hero h1 { font-size: 2.6rem; margin: 22px 0 8px; line-height: 1.1; }
+  .hero p { margin: 0 auto; max-width: 560px; font-size: 1.1rem; }
+  .btn { color:#17132E !important; display: inline-block; margin-top: 28px; padding: 13px 28px; border-radius: 999px; background: var(--terra); border: 1px solid var(--line); box-shadow: 0 0 24px rgba(156,134,255,.35); text-decoration: none; font-size: 1.1rem; }
+  .btn:active { transform: translateY(3px); box-shadow: 0 0 10px rgba(156,134,255,.35); }
+  main { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: -40px 0 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 20px; box-shadow: 0 0 24px rgba(156,134,255,.35); }
+  .card .emoji { font-size: 28px; }
+  .card h3 { margin: 8px 0 4px; font-size: 1.15rem; }
+  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  h2 { text-align: center; margin: 56px 0 20px; font-size: 1.8rem; }
+  .shots { display: flex; gap: 16px; overflow-x: auto; padding: 4px 4px 16px; scroll-snap-type: x mandatory; }
+  .shots img { height: 380px; width: auto; border-radius: 18px; border: 1px solid var(--line); scroll-snap-align: center; flex: none; }
+  @media (max-width: 480px) { .shots img { height: 220px; } .hero h1 { font-size: 2.2rem; } }
+  footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 48px 16px 40px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="icon-512.png" alt="Tunezip icon">
+  <h1>Tunezip: Audio Cutter</h1>
+  <p>Cut your ringtone, shrink big recordings, convert to MP3, M4A or WAV, and keep just the sound from a video. All on your phone.</p>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.anhrice.tunezip">Get it on Google Play</a>
+</header>
+<main>
+  <section class="features">
+    <div class="card"><div class="emoji">✂️</div><h3>Cut and ringtone</h3><p>Drag on the waveform, add fades, set it as ringtone or alarm.</p></div>
+    <div class="card"><div class="emoji">🗜️</div><h3>Compress</h3><p>Shrink FLAC, WAV and big MP3 files.</p></div>
+    <div class="card"><div class="emoji">🔁</div><h3>Convert</h3><p>MP3, M4A and WAV.</p></div>
+    <div class="card"><div class="emoji">🎬</div><h3>From video</h3><p>Keep only the sound.</p></div>
+    <div class="card"><div class="emoji">🔒</div><h3>Private and offline</h3><p>No account, no uploads, no media permission.</p></div>
+  </section>
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <img src="img/screen-01.png" alt="Tunezip screenshot 1" loading="lazy">
+    <img src="img/screen-02.png" alt="Tunezip screenshot 2" loading="lazy">
+    <img src="img/screen-03.png" alt="Tunezip screenshot 3" loading="lazy">
+    <img src="img/screen-04.png" alt="Tunezip screenshot 4" loading="lazy">
+    <img src="img/screen-05.png" alt="Tunezip screenshot 5" loading="lazy">
+    <img src="img/screen-06.png" alt="Tunezip screenshot 6" loading="lazy">
+  </div></main>
+<footer>
+  <p><a href="privacy-policy.html">Privacy Policy</a></p>
+  <p><a href="../">More apps &amp; games from anhrice</a></p>
+  <p>© 2026 anhrice</p>
+</footer>
+</body>
+</html>
