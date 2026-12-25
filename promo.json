@@ -2,6 +2,14 @@
  "version": 1,
  "apps": [
   {
+   "pkg": "com.anhrice.skyjam",
+   "name": "SkyJam",
+   "tagline": "Idle Airline",
+   "icon": "https://anhphan14-dev.github.io/skyjam/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.infiniterooms",
    "name": "Infinite Rooms",
    "tagline": "108 Secrets",
