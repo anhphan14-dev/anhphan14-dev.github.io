@@ -10,19 +10,51 @@
    "live": false
   },
   {
-   "pkg": "com.anhrice.infiniterooms",
-   "name": "Infinite Rooms",
-   "tagline": "108 Secrets",
-   "icon": "https://anhphan14-dev.github.io/infiniterooms/icon-512.png",
-   "group": "games",
-   "live": false
-  },
-  {
    "pkg": "com.anhrice.animalchess",
    "name": "Animal Chess",
    "tagline": "Jungle Battle",
    "icon": "https://anhphan14-dev.github.io/animalchess/icon-512.png",
    "group": "board",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.balloonmerge",
+   "name": "Balloon Merge",
+   "tagline": "Sky Pop",
+   "icon": "https://anhphan14-dev.github.io/balloonmerge/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.beastmerge",
+   "name": "Beast Merge",
+   "tagline": "Elemental Guardians",
+   "icon": "https://anhphan14-dev.github.io/beastmerge/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.birthdaycard",
+   "name": "Birthday Card Maker & Song",
+   "tagline": "",
+   "icon": "https://anhphan14-dev.github.io/birthdaycard/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.bladeorbit",
+   "name": "Sword Arena",
+   "tagline": "Blade Orbit",
+   "icon": "https://anhphan14-dev.github.io/bladeorbit/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.flagheist",
+   "name": "Flag Heist",
+   "tagline": "Capture the Flag",
+   "icon": "https://anhphan14-dev.github.io/flagheist/icon-512.png",
+   "group": "other",
    "live": false
   },
   {
@@ -42,6 +74,38 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.connecticon",
+   "name": "Connect Icon",
+   "tagline": "Link Match",
+   "icon": "https://anhphan14-dev.github.io/connecticon/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.ngaycuoihoi",
+   "name": "Ngày Cưới Hỏi",
+   "tagline": "Chọn Ngày Tốt (29 ký tự)",
+   "icon": "https://anhphan14-dev.github.io/ngaycuoihoi/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.decompose",
+   "name": "Decompose",
+   "tagline": "Survive the Ruins",
+   "icon": "https://anhphan14-dev.github.io/decompose/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.diamondsplix",
+   "name": "Diamond Splix",
+   "tagline": "Territory Arena",
+   "icon": "https://anhphan14-dev.github.io/diamondsplix/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.dominoduel",
    "name": "Domino Duel",
    "tagline": "Classic Dominoes",
@@ -58,11 +122,43 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.elementmerge",
+   "name": "Fuse Atoms",
+   "tagline": "Element Merge",
+   "icon": "https://anhphan14-dev.github.io/elementmerge/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.elemix",
+   "name": "Elemix",
+   "tagline": "Craft Anything",
+   "icon": "https://anhphan14-dev.github.io/elemix/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.fangdenhut",
    "name": "Fang den Hut",
    "tagline": "Catch the Hat",
    "icon": "https://anhphan14-dev.github.io/fangdenhut/icon-512.png",
    "group": "board",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.finddifference",
+   "name": "Find Difference Kids",
+   "tagline": "Spot It!",
+   "icon": "https://anhphan14-dev.github.io/finddifference/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.fit100",
+   "name": "Fit100",
+   "tagline": "100-Day Home Workout",
+   "icon": "https://anhphan14-dev.github.io/fit100/icon-512.png",
+   "group": "other",
    "live": false
   },
   {
@@ -82,6 +178,30 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.fractalexplorer",
+   "name": "Fractal Explorer",
+   "tagline": "Infinite Zoom",
+   "icon": "https://anhphan14-dev.github.io/fractalexplorer/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.glyphidle",
+   "name": "Glyph Idle",
+   "tagline": "Letter Colony",
+   "icon": "https://anhphan14-dev.github.io/glyphidle/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.glyphworld",
+   "name": "Glyph World",
+   "tagline": "Evolve & Ascend",
+   "icon": "https://anhphan14-dev.github.io/glyphworld/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.hnefatafl",
    "name": "Hnefatafl",
    "tagline": "Viking Chess",
@@ -90,11 +210,43 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.hooponopono",
+   "name": "Ho'oponopono",
+   "tagline": "Cleanse & Heal",
+   "icon": "https://anhphan14-dev.github.io/hooponopono/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.infiniterooms",
+   "name": "Infinite Rooms",
+   "tagline": "108 Secrets",
+   "icon": "https://anhphan14-dev.github.io/infiniterooms/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.laska",
    "name": "Laska",
    "tagline": "Stack Checkers",
    "icon": "https://anhphan14-dev.github.io/laska/icon-512.png",
    "group": "board",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.mergeracer",
+   "name": "Merge Racer",
+   "tagline": "Traffic Rush",
+   "icon": "https://anhphan14-dev.github.io/mergeracer/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.ngaytot",
+   "name": "Lịch Ngày Tốt",
+   "tagline": "Xem Ngày Tốt Xấu",
+   "icon": "https://anhphan14-dev.github.io/ngaytot/icon-512.png",
+   "group": "other",
    "live": false
   },
   {
@@ -114,11 +266,27 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.pilatesflow",
+   "name": "Pilates Flow",
+   "tagline": "100-Day Home Pilates",
+   "icon": "https://anhphan14-dev.github.io/pilatesflow/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.rpsarena",
    "name": "RPS Arena",
    "tagline": "Rock Paper Scissors",
    "icon": "https://anhphan14-dev.github.io/rpsarena/icon-512.png",
-   "group": "board",
+   "group": "other",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.richmerge",
+   "name": "Rich Merge",
+   "tagline": "Billionaire 2048",
+   "icon": "https://anhphan14-dev.github.io/richmerge/icon-512.png",
+   "group": "other",
    "live": false
   },
   {
@@ -130,43 +298,19 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.sevensins",
+   "name": "7 Sins Arena",
+   "tagline": "Devour & Survive",
+   "icon": "https://anhphan14-dev.github.io/sevensins/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.shutthebox",
    "name": "Shut the Box",
    "tagline": "Dice Tiles",
    "icon": "https://anhphan14-dev.github.io/shutthebox/icon-512.png",
    "group": "board",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.soulcourt",
-   "name": "Soul Court",
-   "tagline": "Heaven or Hell",
-   "icon": "https://anhphan14-dev.github.io/soulcourt/icon-512.png",
-   "group": "board",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.tinyplanets",
-   "name": "Tiny Planets",
-   "tagline": "Wanderer Idle",
-   "icon": "https://anhphan14-dev.github.io/tinyplanets/icon-512.png",
-   "group": "games",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.towerconquest",
-   "name": "Tower Conquest",
-   "tagline": "Nation Rush",
-   "icon": "https://anhphan14-dev.github.io/towerconquest/icon-512.png",
-   "group": "games",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.beastmerge",
-   "name": "Beast Merge",
-   "tagline": "Elemental Guardians",
-   "icon": "https://anhphan14-dev.github.io/beastmerge/icon-512.png",
-   "group": "games",
    "live": false
   },
   {
@@ -178,11 +322,43 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.soulcourt",
+   "name": "Soul Court",
+   "tagline": "Heaven or Hell",
+   "icon": "https://anhphan14-dev.github.io/soulcourt/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.studylab",
+   "name": "Study Lab",
+   "tagline": "Smart Learning",
+   "icon": "https://anhphan14-dev.github.io/studylab/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.tigersgoats",
    "name": "Aadu Puli Aattam",
    "tagline": "Tigers and Goats",
    "icon": "https://anhphan14-dev.github.io/tigersgoats/icon-512.png",
    "group": "board",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.towerconquest",
+   "name": "Tower Conquest",
+   "tagline": "Nation Rush",
+   "icon": "https://anhphan14-dev.github.io/towerconquest/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.tradeatlas",
+   "name": "Trade Atlas",
+   "tagline": "Import-Export Dictionary",
+   "icon": "https://anhphan14-dev.github.io/tradeatlas/icon-512.png",
+   "group": "other",
    "live": false
   },
   {
@@ -194,6 +370,22 @@
    "live": false
   },
   {
+   "pkg": "com.anhrice.voideater",
+   "name": "Void Eater",
+   "tagline": "Black Hole Arena",
+   "icon": "https://anhphan14-dev.github.io/voideater/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
+   "pkg": "com.anhrice.whoami",
+   "name": "Who Am I",
+   "tagline": "Self Discovery",
+   "icon": "https://anhphan14-dev.github.io/whoami/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.wolfsheep",
    "name": "Wolf vs Sheep",
    "tagline": "Meadow Chase",
@@ -202,307 +394,19 @@
    "live": false
   },
   {
-   "pkg": "com.anhrice.honeysplix",
-   "name": "Honey Splix",
-   "tagline": "Bee Hive Arena",
-   "icon": "https://anhphan14-dev.github.io/honeysplix/icon-512.png",
-   "group": "board",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.diamondsplix",
-   "name": "Diamond Splix",
-   "tagline": "Territory Arena",
-   "icon": "https://anhphan14-dev.github.io/diamondsplix/icon-512.png",
-   "group": "board",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.voideater",
-   "name": "Void Eater",
-   "tagline": "Black Hole Arena",
-   "icon": "https://anhphan14-dev.github.io/voideater/icon-512.png",
-   "group": "board",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.sevensins",
-   "name": "7 Sins Arena",
-   "tagline": "Devour & Survive",
-   "icon": "https://anhphan14-dev.github.io/sevensins/icon-512.png",
-   "group": "board",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.tessellate",
-   "name": "Tessellate",
-   "tagline": "Draw a tile, tile the wall",
-   "icon": "https://anhphan14-dev.github.io/tessellate/icon-512.png",
-   "group": "puzzle",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.rubiksolve",
-   "name": "Rubik Solve 3D",
-   "tagline": "Twist cubes in 3D",
-   "icon": "https://anhphan14-dev.github.io/rubiksolve/icon-512.png",
-   "group": "puzzle",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.decompose",
-   "name": "Decompose",
-   "tagline": "Break it down, survive",
-   "icon": "https://anhphan14-dev.github.io/decompose/icon-512.png",
-   "group": "puzzle",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.elemix",
-   "name": "Elemix",
-   "tagline": "Craft anything",
-   "icon": "https://anhphan14-dev.github.io/elemix/icon-512.png",
-   "group": "puzzle",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.cinderbirds",
-   "name": "Cinder Birds",
-   "tagline": "Sort. Sparkle. Reach the ball.",
-   "icon": "https://anhphan14-dev.github.io/cinderbirds/icon-512.png",
-   "group": "idle",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.cupidarcher",
-   "name": "Cupid Archer",
-   "tagline": "Shoot love arrows. Match the city.",
-   "icon": "https://anhphan14-dev.github.io/cupidarcher/icon-512.png",
-   "group": "casual",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.librarybots",
-   "name": "Library Bots",
-   "tagline": "Shelve. Relax. Repeat.",
-   "icon": "https://anhphan14-dev.github.io/librarybots/icon-512.png",
-   "group": "idle",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.glyphidle",
-   "name": "Glyph Idle",
-   "tagline": "Tap. Grow. Ascend.",
-   "icon": "https://anhphan14-dev.github.io/glyphidle/icon-512.png",
-   "group": "board",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.glyphworld",
-   "name": "Glyph World",
-   "tagline": "Evolve & Ascend",
-   "icon": "https://anhphan14-dev.github.io/glyphworld/icon-512.png",
-   "group": "board",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.flagheist",
-   "name": "Flag Heist",
-   "tagline": "Capture the Flag",
-   "icon": "https://anhphan14-dev.github.io/flagheist/icon-512.png",
-   "group": "board",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.fit100",
-   "name": "Fit100",
-   "tagline": "100-day home workouts",
-   "icon": "https://anhphan14-dev.github.io/fit100/icon-512.png",
-   "group": "health",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.pilatesflow",
-   "name": "Pilates Flow",
-   "tagline": "100-day home Pilates",
-   "icon": "https://anhphan14-dev.github.io/pilatesflow/icon-512.png",
-   "group": "health",
+   "pkg": "com.anhrice.xemtuoi",
+   "name": "Xem Tuổi",
+   "tagline": "Cưới, Sinh Con, Làm Nhà",
+   "icon": "https://anhphan14-dev.github.io/xemtuoi/icon-512.png",
+   "group": "other",
    "live": false
   },
   {
    "pkg": "com.anhrice.yoga100",
    "name": "Yoga100",
-   "tagline": "100-day home yoga",
+   "tagline": "100-Day Home Yoga",
    "icon": "https://anhphan14-dev.github.io/yoga100/icon-512.png",
-   "group": "health",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.stridey",
-   "name": "Stridey",
-   "tagline": "Walk with your crew",
-   "icon": "https://anhphan14-dev.github.io/stridey/icon-512.png",
-   "group": "health",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.hooponopono",
-   "name": "Hoʻoponopono",
-   "tagline": "Cleanse and heal",
-   "icon": "https://anhphan14-dev.github.io/hooponopono/icon-512.png",
-   "group": "health",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.birthdaycard",
-   "name": "Birthday Card Maker",
-   "tagline": "Cards, cake and song",
-   "icon": "https://anhphan14-dev.github.io/birthdaycard/icon-512.png",
-   "group": "lifestyle",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.studylab",
-   "name": "Study Lab",
-   "tagline": "Learn smarter",
-   "icon": "https://anhphan14-dev.github.io/studylab/icon-512.png",
-   "group": "health",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.ngaytot",
-   "name": "Lịch Ngày Tốt",
-   "tagline": "Xem ngày tốt xấu",
-   "icon": "https://anhphan14-dev.github.io/ngaytot/icon-512.png",
-   "group": "health",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.ngaycuoihoi",
-   "name": "Ngày Cưới Hỏi",
-   "tagline": "Chọn ngày cưới, hợp tuổi",
-   "icon": "https://anhphan14-dev.github.io/ngaycuoihoi/icon-512.png",
-   "group": "health",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.whoami",
-   "name": "Who Am I",
-   "tagline": "Self discovery",
-   "icon": "https://anhphan14-dev.github.io/whoami/icon-512.png",
-   "group": "health",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.finddifference",
-   "name": "Find Difference Kids",
-   "tagline": "Spot It!",
-   "icon": "https://anhphan14-dev.github.io/finddifference/icon-512.png",
-   "group": "kids",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.connecticon",
-   "name": "Connect Icon",
-   "tagline": "Link Match",
-   "icon": "https://anhphan14-dev.github.io/connecticon/icon-512.png",
-   "group": "puzzle",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.tribeconquest",
-   "name": "Tribe Conquest",
-   "tagline": "Stone Age War",
-   "icon": "https://anhphan14-dev.github.io/tribeconquest/icon-512.png",
-   "group": "games",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.whirlpoolfeast",
-   "name": "Whirlpool Feast",
-   "tagline": "Chill IO",
-   "icon": "https://anhphan14-dev.github.io/whirlpoolfeast/icon-512.png",
-   "group": "games",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.lightupio",
-   "name": "Light Up io",
-   "tagline": "Dark Night",
-   "icon": "https://anhphan14-dev.github.io/lightupio/icon-512.png",
-   "group": "games",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.tightspot",
-   "name": "Tight Spot",
-   "tagline": "Parking Sim",
-   "icon": "https://anhphan14-dev.github.io/tightspot/icon-512.png",
-   "group": "games",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.blockarrange",
-   "name": "Block Arrange",
-   "tagline": "Puzzle Modes",
-   "icon": "https://anhphan14-dev.github.io/blockarrange/icon-512.png",
-   "group": "puzzle",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.splatduel",
-   "name": "Splat Duel",
-   "tagline": "2 Player Turf War",
-   "icon": "https://anhphan14-dev.github.io/splatduel/icon-512.png",
-   "group": "games",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.smashfest",
-   "name": "Smash Fest",
-   "tagline": "Sling. Smash. Repeat.",
-   "icon": "https://anhphan14-dev.github.io/smashfest/icon-512.png",
-   "group": "games",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.pitchpotmaster",
-   "name": "Pitch Pot Master",
-   "tagline": "Toss. Swish. Master.",
-   "icon": "https://anhphan14-dev.github.io/pitchpotmaster/icon-512.png",
-   "group": "games",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.drawtosave",
-   "name": "Draw to Save",
-   "tagline": "Draw. Shield. Rescue.",
-   "icon": "https://anhphan14-dev.github.io/drawtosave/icon-512.png",
-   "group": "games",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.tidyroom",
-   "name": "Tidy Room",
-   "tagline": "Sort. Tidy. Sparkle.",
-   "icon": "https://anhphan14-dev.github.io/tidyroom/icon-512.png",
-   "group": "games",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.cutesudoku",
-   "name": "Cute Sudoku",
-   "tagline": "Solve. Pop. Smile.",
-   "icon": "https://anhphan14-dev.github.io/cutesudoku/icon-512.png",
-   "group": "games",
-   "live": false
-  },
-  {
-   "pkg": "com.anhrice.pairly",
-   "name": "Pairly",
-   "tagline": "Match. Pop. Relax.",
-   "icon": "https://anhphan14-dev.github.io/pairly/icon-512.png",
-   "group": "games",
+   "group": "other",
    "live": false
   }
  ]
