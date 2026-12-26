@@ -2,6 +2,14 @@
  "version": 1,
  "apps": [
   {
+   "pkg": "com.anhrice.quietexit",
+   "name": "QuietExit",
+   "tagline": "Social Escape",
+   "icon": "https://anhphan14-dev.github.io/quietexit/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.skyjam",
    "name": "SkyJam",
    "tagline": "Idle Airline",
