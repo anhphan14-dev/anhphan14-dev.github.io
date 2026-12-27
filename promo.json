@@ -2,6 +2,14 @@
  "version": 1,
  "apps": [
   {
+   "pkg": "com.anhrice.convertix",
+   "name": "Convertix",
+   "tagline": "Unit & Currency",
+   "icon": "https://anhphan14-dev.github.io/convertix/icon-512.png",
+   "group": "other",
+   "live": false
+  },
+  {
    "pkg": "com.anhrice.quietexit",
    "name": "QuietExit",
    "tagline": "Social Escape",
