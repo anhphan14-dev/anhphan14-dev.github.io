@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edit PDF: Sign &amp; Fill</title>
+<meta name="description" content="Sign, fill and edit PDF files on your phone. Offline, no account, no watermark.">
+<meta property="og:title" content="Edit PDF: Sign &amp; Fill">
+<meta property="og:image" content="https://anhphan14-dev.github.io/editpdf/img/feature-graphic.png">
+<link rel="icon" href="icon-512.png">
+<style>
+  :root { --cream: #F4F1EA; --pink: #E9EDFB; --choc: #1B2440; --terra: #FFD166;
+    --bg: var(--cream); --fg: var(--choc); --muted: #6B7188; --card: #FFFFFF; --line: var(--choc); --accent: #2449C7; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--accent); }
+  h1, h2, h3, .btn { font-family: system-ui, sans-serif; font-weight: 600; }
+  .hero { background: var(--pink); color: var(--choc); text-align: center; padding: 64px 16px 80px; border-bottom: 2px solid var(--choc); }
+  .hero img { width: 112px; height: 112px; border-radius: 26px; border: 2px solid var(--choc); box-shadow: 0 5px 0 var(--choc); }
+  .hero h1 { font-size: 2.6rem; margin: 22px 0 8px; line-height: 1.1; }
+  .hero p { margin: 0 auto; max-width: 560px; font-size: 1.1rem; }
+  .btn { display: inline-block; margin-top: 28px; padding: 13px 28px; border-radius: 999px; background: var(--terra); color: var(--choc); border: 2px solid var(--choc); box-shadow: 0 4px 0 var(--choc); text-decoration: none; font-size: 1.1rem; }
+  .btn:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--choc); }
+  main { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: -40px 0 0; }
+  .card { background: var(--card); border: 2px solid var(--choc); border-radius: 20px; padding: 20px; box-shadow: 0 4px 0 var(--choc); }
+  .card .emoji { font-size: 28px; }
+  .card h3 { margin: 8px 0 4px; font-size: 1.15rem; }
+  .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+  h2 { text-align: center; margin: 56px 0 20px; font-size: 1.8rem; }
+  .shots { display: flex; gap: 16px; overflow-x: auto; padding: 4px 4px 16px; scroll-snap-type: x mandatory; }
+  .shots img { height: 380px; width: auto; border-radius: 18px; border: 2px solid var(--choc); scroll-snap-align: center; flex: none; }
+  @media (max-width: 480px) { .shots img { height: 220px; } .hero h1 { font-size: 2.2rem; } }
+  footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 48px 16px 40px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="icon-512.png" alt="Edit PDF icon">
+  <h1>Edit PDF: Sign &amp; Fill</h1>
+  <p>Sign it, fill it in, fix it and send it back. Everything happens on your phone: offline, no account, no watermark.</p>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.anhrice.editpdf">Get it on Google Play</a>
+</header>
+<main>
+  <section class="features">
+    <div class="card"><h3>Sign</h3><p>Draw your signature or take it from a photo of paper, then place it anywhere.</p></div>
+    <div class="card"><h3>Fill forms</h3><p>Tap the boxes of a form, or type anywhere on a scanned page.</p></div>
+    <div class="card"><h3>Edit text</h3><p>Tap a line to change a word, a date or a number.</p></div>
+    <div class="card"><h3>Mark up</h3><p>Highlight, draw, add ticks, stamps and pictures.</p></div>
+    <div class="card"><h3>Black out</h3><p>Remove private details for good before you send a file.</p></div>
+    <div class="card"><h3>Pages</h3><p>Reorder, turn or delete pages; add page numbers or a watermark.</p></div>
+  </section>
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <img src="img/screen-01.png" alt="Edit PDF screenshot 1" loading="lazy">
+    <img src="img/screen-02.png" alt="Edit PDF screenshot 2" loading="lazy">
+    <img src="img/screen-03.png" alt="Edit PDF screenshot 3" loading="lazy">
+    <img src="img/screen-04.png" alt="Edit PDF screenshot 4" loading="lazy">
+    <img src="img/screen-05.png" alt="Edit PDF screenshot 5" loading="lazy">
+    <img src="img/screen-06.png" alt="Edit PDF screenshot 6" loading="lazy">
+  </div>
+</main>
+<footer><a href="privacy-policy.html">Privacy policy</a></footer>
+</body>
+</html>
